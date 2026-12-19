@@ -58,20 +58,20 @@
   .timer span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);padding:2px 7px;border-radius:7px;min-width:30px;display:inline-block;text-align:center}
 
   /* Hero */
-  .hero{padding:64px 0 54px;text-align:center;position:relative}
-  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--lilac-soft);color:var(--lilac-dark);border:1px solid var(--lilac-mid);padding:7px 16px;border-radius:99px;font-size:12.5px;font-weight:800;margin-bottom:20px;letter-spacing:.2px}
-  .hero h1{font-family:var(--serif);font-size:clamp(34px,5.2vw,56px);line-height:1.06;letter-spacing:-.8px;max-width:920px;margin:0 auto 20px;color:var(--ink)}
+  .hero{padding:36px 0 42px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.02fr 1.08fr;gap:36px;align-items:center;text-align:left}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--lilac-soft);color:var(--lilac-dark);border:1px solid var(--lilac-mid);padding:6px 14px;border-radius:99px;font-size:12px;font-weight:800;margin-bottom:14px;letter-spacing:.2px}
+  .hero h1{font-family:var(--serif);font-size:clamp(31px,4.1vw,46px);line-height:1.06;letter-spacing:-.7px;margin:0 0 14px;color:var(--ink)}
   .hero h1 em{font-style:italic;color:var(--lilac)}
-  .hero p.lead{font-size:clamp(16px,2vw,18.5px);color:var(--muted);max-width:740px;margin:0 auto 30px;line-height:1.65}
-  .hero-ctas{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
-  .hero-micro{font-size:13px;color:var(--muted);max-width:680px;margin:0 auto}
+  .hero p.lead{font-size:clamp(15px,1.7vw,16.5px);color:var(--muted);margin:0 0 22px;line-height:1.55;max-width:520px}
+  .hero-ctas{display:flex;align-items:center;justify-content:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .hero-micro{font-size:12.5px;color:var(--muted);max-width:520px;margin:0}
   .hero-micro strong{color:var(--ink)}
-  .trust-pills{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:26px auto 0;max-width:900px}
-  .tpill{background:var(--white);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:12.5px;font-weight:600;color:var(--ink);box-shadow:0 3px 10px rgba(72,48,125,.04)}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:40px auto 0;max-width:960px}
-  .stat{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px 14px;box-shadow:0 6px 20px rgba(72,48,125,.05)}
-  .stat strong{display:block;font-family:var(--serif);font-size:30px;color:var(--lilac);line-height:1.1}
-  .stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+  .hero-stage .app-win{box-shadow:0 20px 46px rgba(42,33,66,.16)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px auto 0;text-align:center}
+  .stat{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px 14px;box-shadow:0 6px 20px rgba(72,48,125,.05)}
+  .stat strong{display:block;font-family:var(--serif);font-size:28px;color:var(--lilac);line-height:1.1}
+  .stat span{font-size:12px;color:var(--muted);font-weight:600}
 
   /* Sections */
   section{padding:68px 0;scroll-margin-top:110px}
@@ -222,6 +222,38 @@
   .plan-trial-link{text-align:center;font-size:13px;font-weight:700;color:var(--lilac);padding:6px}
   .plan-trial-link:hover{text-decoration:underline}
 
+  /* Demo 5: Ficha de Sesión + Verbatim + Sugerencias */
+  .sess-header{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid #E6DDF5;border-radius:12px;padding:10px 12px;margin-bottom:10px}
+  .sess-badge{font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:99px;background:#EDE6FA;color:var(--lilac-dark)}
+  .sess-box{background:#fff;border:1px solid #E6DDF5;border-radius:12px;padding:11px 12px;margin-bottom:10px}
+  .sess-box-lbl{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin-bottom:4px;display:flex;justify-content:space-between}
+  .sess-verbatim{font-size:12px;color:var(--ink);line-height:1.5;min-height:46px}
+  .sess-sugg-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+  .sess-sugg{background:#FAF8FE;border:1px solid #DFD3F8;border-radius:10px;padding:8px 10px;opacity:.35;transform:translateY(4px);transition:.35s ease}
+  .sess-sugg.on{opacity:1;transform:translateY(0);background:#F4EEFD;border-color:#BFA8EE}
+  .sess-sugg strong{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--lilac-dark);margin-bottom:2px}
+  .sess-sugg span{font-size:11.5px;font-weight:600;color:var(--ink);line-height:1.35;display:block}
+  .sess-res-bar{background:#ECFDF5;border:1px solid #A7F3D0;border-radius:10px;padding:8px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px;opacity:.35;transition:.35s ease}
+  .sess-res-bar.on{opacity:1}
+  .sess-res-bar span{font-size:11.5px;font-weight:700;color:#065F46}
+  .sess-res-bar b{font-size:10.5px;background:#059669;color:#fff;padding:3px 8px;border-radius:7px;white-space:nowrap}
+
+  /* Slot: Solo Biblioteca con advertencia */
+  .lib-only-box{max-width:940px;margin:26px auto 0;background:#FFFBEB;border:1.5px dashed #F59E0B;border-radius:20px;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .lib-only-box h4{font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:4px}
+  .lib-only-box p{font-size:13.5px;color:#78350F;max-width:620px;line-height:1.5}
+  .lib-only-warn{display:inline-flex;align-items:center;gap:6px;background:#FEF3C7;color:#92400E;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;padding:4px 10px;border-radius:99px;margin-bottom:8px}
+
+  /* Testimonios */
+  .testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .t-card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 6px 22px rgba(72,48,125,.05);display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+  .t-stars{color:#E0A82E;font-size:14px;letter-spacing:2px;margin-bottom:8px}
+  .t-quote{color:var(--ink);font-size:14.5px;line-height:1.6}
+  .t-author{border-top:1px solid var(--line);padding-top:12px;font-size:13px}
+  .t-author strong{display:block;color:var(--ink);font-size:14px}
+  .t-author span{color:var(--muted)}
+  @media(max-width:860px){.testimonials{grid-template-columns:1fr}.sess-sugg-grid{grid-template-columns:1fr}}
+
   /* FAQ */
   .faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
   details{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
@@ -240,6 +272,9 @@
 
   @media(max-width:920px){
     .nav-menu{display:none}
+    .hero-grid{grid-template-columns:1fr;text-align:center;gap:24px}
+    .hero p.lead,.hero-micro{margin-left:auto;margin-right:auto}
+    .hero-ctas{justify-content:center}
     .vs-grid,.demo-row,.demo-row.rev,.plans-grid{grid-template-columns:1fr}
     .demo-row.rev .demo-copy,.demo-row.rev .demo-stage{order:initial}
     .feat-grid{grid-template-columns:repeat(2,1fr)}
@@ -291,20 +326,53 @@
 <main class="wrap">
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-badge">⚡ Desarrollado por psicólogos · Para necesidades clínicas reales</div>
-    <h1>El consultorio online <em>más potente y completo</em> creado para psicólogos.</h1>
-    <p class="lead">Nacido desde la práctica clínica real para resolver lo que ninguna aplicación genérica te ofrecía: <strong>motor orientativo DSM-5</strong>, <strong>informes psicológicos automatizados</strong>, <strong>historia clínica oficial en PDF</strong>, <strong>recordatorios push discretos</strong> y <strong>+1.000 recursos terapéuticos</strong> integrados dentro de cada sesión.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-lg" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Consultorio Pro · <span class="strike">$159.99</span> $59.99 USD/año →</a>
-      <a class="btn btn-outline btn-lg" href="https://app.vineaterapia.com" target="_blank" rel="noopener">Probar 14 días gratis (sin tarjeta)</a>
-    </div>
-    <p class="hero-micro">Pago único anual equivalente a <strong>solo $5.00 USD/mes</strong> · Incluye acceso total a la Biblioteca Psicológica (valorada en $29.99 USD) · Activación inmediata en tu correo.</p>
-
-    <div class="trust-pills">
-      <span class="tpill">🔒 Cierre automático 30 min por seguridad clínica</span>
-      <span class="tpill">📱 Instalable en iPhone, Android, Mac y Windows</span>
-      <span class="tpill">📄 PDFs oficiales listos en 1 clic</span>
-      <span class="tpill">💳 Pago en tu moneda local vía Hotmart</span>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badge">⚡ Hecho por psicólogos · Para psicólogos</div>
+        <h1>Tu consultorio online <em>en piloto asistido</em>.</h1>
+        <p class="lead">Registra tu verbatim y recibe <strong>sugerencias automáticas</strong>, motor <strong>DSM-5</strong>, informes en PDF y <strong>+1.000 fichas</strong> integradas en cada sesión.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-lg" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Pro · <span class="strike">$159.99</span> $59.99/año →</a>
+          <a class="btn btn-outline btn-lg" href="https://app.vineaterapia.com" target="_blank" rel="noopener">Prueba 14 días gratis</a>
+        </div>
+        <p class="hero-micro">Equivale a <strong>$5.00 USD/mes</strong> · Incluye la Biblioteca (valorada en $29.99) · Activación inmediata.</p>
+      </div>
+      <div class="hero-stage">
+        <div class="app-win">
+          <div class="app-bar">
+            <div class="app-dots"><i></i><i></i><i></i></div>
+            <span class="app-url">Sesiones · Paciente: Camila R.</span>
+            <span class="app-live">Sesión en vivo</span>
+          </div>
+          <div class="app-body">
+            <div class="sess-header">
+              <div>
+                <strong style="font-size:12.5px;color:var(--ink);display:block">Sesión N° 5 · Seguimiento</strong>
+                <span style="font-size:11px;color:var(--muted)">Martes · 10:00 hrs · Honorarios: Pagada</span>
+              </div>
+              <span class="sess-badge">Desplegada ▾</span>
+            </div>
+            <div class="sess-box">
+              <div class="sess-box-lbl"><span>✍️ Verbatim de la sesión</span><span style="color:var(--lilac)" id="demo-sess-st">Analizando…</span></div>
+              <div class="sess-verbatim" id="demo-sess-verb"></div>
+            </div>
+            <div class="sess-sugg-grid">
+              <div class="sess-sugg" id="demo-sess-s1">
+                <strong>🎯 Tema principal sugerido</strong>
+                <span>Límites personales y miedo a decepcionar</span>
+              </div>
+              <div class="sess-sugg" id="demo-sess-s2">
+                <strong>🔍 Indicadores observados</strong>
+                <span>Autoexigencia elevada · Culpa al decir «no»</span>
+              </div>
+            </div>
+            <div class="sess-res-bar" id="demo-sess-res">
+              <span>📚 Ficha sugerida: <em>Asertividad y Límites Saludables.pdf</em></span>
+              <b>Adjuntar y enviar →</b>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="stats">
@@ -352,7 +420,7 @@
   <section id="demos">
     <div class="sec-head">
       <span class="kicker">Funcionamiento real por dentro</span>
-      <h2>Mira las 4 funciones que convierten tu consulta en otro nivel</h2>
+      <h2>Mira las otras 4 funciones que convierten tu consulta en otro nivel</h2>
       <p>Estas vistas reproducen en vivo cómo trabaja Vine a Terapia con tus pacientes reales (datos ficticios de demostración).</p>
     </div>
 
@@ -552,6 +620,7 @@
           </div>
         </div>
       </div>
+
     </div>
   </section>
 
@@ -682,6 +751,48 @@
           <a class="plan-trial-link" href="https://app.vineaterapia.com" target="_blank" rel="noopener">¿Prefieres probarlo primero? Inicia 14 días gratis sin tarjeta →</a>
         </div>
       </div>
+    </div>
+
+    <!-- SLOT: COMPRA SOLO LA BIBLIOTECA CON ADVERTENCIA -->
+    <div class="lib-only-box">
+      <div>
+        <span class="lib-only-warn">⚠️ Advertencia · Te perderás todos los beneficios del Consultorio Pro</span>
+        <h4>¿Solo quieres comprar la Biblioteca de +1.000 fichas?</h4>
+        <p>Puedes adquirir únicamente la Biblioteca en <strong>/recursos</strong>, pero <strong>te perderás todos los beneficios del Consultorio Pro</strong>: pacientes ilimitados, motor orientativo DSM-5, informes psicológicos automatizados en PDF, historia clínica oficial de 4 páginas, recordatorios push discretos y control de cobros.</p>
+      </div>
+      <a class="btn btn-outline btn-sm" href="/recursos" style="border-color:#F59E0B;color:#92400E">Ir a comprar solo la Biblioteca →</a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section id="testimonios" style="padding-top:20px">
+    <div class="sec-head">
+      <span class="kicker">Experiencia clínica real</span>
+      <h2>Lo que dicen psicólogos que ya probaron el Consultorio</h2>
+      <p>Colegas que dejaron atrás las carpetas sueltas y las horas perdidas redactando informes.</p>
+    </div>
+    <div class="testimonials">
+      <article class="t-card">
+        <div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">“Había probado tres plataformas antes y todas estaban pensadas para médicos. Aquí se nota que lo hicieron psicólogos: el análisis del verbatim, el motor orientativo DSM-5 y tener las fichas dentro de cada sesión me cambió la semana.”</p>
+        </div>
+        <div class="t-author"><strong>Psic. Daniela Contreras</strong><span>Psicóloga Clínica · Consulta privada online</span></div>
+      </article>
+      <article class="t-card">
+        <div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">“Antes me demoraba más de una hora armando un Examen del Estado Mental o una Historia Clínica en Word. Ahora lo genero en PDF en menos de dos minutos y queda guardado directo en el expediente del paciente.”</p>
+        </div>
+        <div class="t-author"><strong>Psic. Rodrigo Valenzuela</strong><span>Psicoterapeuta Cognitivo-Conductual</span></div>
+      </article>
+      <article class="t-card">
+        <div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-quote">“Los recordatorios push discretos en el iPhone y la alerta de sesiones sin pagar me salvaron la vida. Ya no se me queda ninguna sesión sin cobrar y por $59.99 al año con toda la Biblioteca incluida es un regalo.”</p>
+        </div>
+        <div class="t-author"><strong>Psic. Mariana Delgado</strong><span>Psicóloga Clínica · Adultos y parejas</span></div>
+      </article>
     </div>
   </section>
 
@@ -843,6 +954,32 @@
     idx=(idx+1)%cards.length;
     cards.forEach((c,i)=>c.classList.toggle('active', i===idx));
   }, 2400);
+})();
+
+// 6) Demo 5: Ficha de Sesión + Verbatim + Sugerencias automáticas
+(function(){
+  const vEl=document.getElementById('demo-sess-verb');
+  const stEl=document.getElementById('demo-sess-st');
+  const s1=document.getElementById('demo-sess-s1');
+  const s2=document.getElementById('demo-sess-s2');
+  const res=document.getElementById('demo-sess-res');
+  const steps=[
+    { txt:'«Esta semana volví a decir que sí a todo en el trabajo aunque estaba agotada…»', st:'Leyendo verbatim…', a:false, b:false, r:false },
+    { txt:'«Esta semana volví a decir que sí a todo… <span class="dsm-hl">cuando pongo un límite siento mucha culpa</span> y miedo a decepcionar.»', st:'Extrayendo tema…', a:true, b:false, r:false },
+    { txt:'«Cuando pongo un límite siento mucha culpa y <span class="dsm-hl">termino exigiéndome el doble</span> para compensar.»', st:'Detectando indicadores…', a:true, b:true, r:false },
+    { txt:'«Quiero practicar decir que no sin sentirme mala persona durante la semana.»', st:'✅ Sugerencias listas', a:true, b:true, r:true }
+  ];
+  let idx=0;
+  function tick(){
+    const s=steps[idx];
+    if(vEl) vEl.innerHTML=s.txt;
+    if(stEl) stEl.textContent=s.st;
+    s1?.classList.toggle('on', s.a);
+    s2?.classList.toggle('on', s.b);
+    res?.classList.toggle('on', s.r);
+    idx=(idx+1)%steps.length;
+  }
+  tick(); setInterval(tick, 2200);
 })();
 </script>
 </body>
