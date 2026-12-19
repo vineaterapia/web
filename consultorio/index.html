@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5GQ3DWNBDL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-5GQ3DWNBDL');
+</script>
+<title>Consultorio Online Pro + Biblioteca — Vine a Terapia</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta name="description" content="El consultorio online más potente y completo desarrollado por psicólogos: motor orientativo DSM-5, informes psicológicos automatizados, historia clínica en PDF, recordatorios push discretos y +1.000 recursos terapéuticos." />
+<style>
+  :root{
+    --lilac:#6D4CBB;--lilac-dark:#56389E;--lilac-soft:#EDE6FA;--lilac-mid:#DFD3F8;
+    --paper:#F7F4FC;--white:#FFFFFF;--ink:#2A2142;--muted:#6D6187;--line:#E6DDF5;
+    --emerald:#059669;--emerald-soft:#ECFDF5;--amber:#B45309;--amber-soft:#FFFBEB;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{text-decoration:none;color:inherit}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* Header & Urgency Bar */
+  header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;min-height:66px;padding:10px 0;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+  .logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#7C5AC8,#5D3EA8);display:grid;place-items:center;box-shadow:0 4px 12px rgba(109,76,187,.25)}
+  .logo svg{width:20px;height:20px}
+  .brand strong{font-family:var(--serif);font-size:18px;display:block;line-height:1.1;white-space:nowrap}
+  .brand span{font-size:11px;color:var(--muted);display:block;white-space:nowrap}
+  .nav-menu{display:flex;align-items:center;gap:22px}
+  .nav-menu a{font-size:14px;font-weight:600;color:var(--muted);transition:.15s;white-space:nowrap}
+  .nav-menu a:hover{color:var(--lilac)}
+  .nav-actions{display:flex;align-items:center;gap:10px;flex-shrink:0}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--lilac);color:#fff;font-weight:700;padding:13px 24px;border-radius:99px;font-size:14.5px;transition:.18s;box-shadow:0 8px 22px rgba(109,76,187,.28)}
+  .btn:hover{background:var(--lilac-dark);transform:translateY(-2px);box-shadow:0 12px 28px rgba(109,76,187,.35)}
+  .btn-lg{padding:16px 30px;font-size:16px}
+  .btn-sm{padding:9px 16px;font-size:13px;white-space:nowrap}
+  .btn-outline{background:var(--white);color:var(--ink);border:1.5px solid var(--lilac-mid);box-shadow:0 4px 14px rgba(72,48,125,.06)}
+  .btn-outline:hover{background:var(--lilac-soft);color:var(--lilac-dark);border-color:var(--lilac)}
+  .btn-white{background:#fff;color:var(--ink);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+  .btn-white:hover{background:#F4EFFC;color:var(--lilac-dark)}
+  .strike{text-decoration:line-through;opacity:.68;font-weight:500}
+
+  .promo-bar{background:linear-gradient(90deg,#2A2142,#4C3384,#2A2142);color:#fff;padding:9px 16px;font-size:13px;border-bottom:1px solid rgba(255,255,255,.12)}
+  .promo-inner{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;text-align:center}
+  .promo-inner strong{color:#F3ECFF}
+  .timer{display:inline-flex;align-items:center;gap:4px;font-variant-numeric:tabular-nums;font-weight:800}
+  .timer span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);padding:2px 7px;border-radius:7px;min-width:30px;display:inline-block;text-align:center}
+
+  /* Hero */
+  .hero{padding:64px 0 54px;text-align:center;position:relative}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--lilac-soft);color:var(--lilac-dark);border:1px solid var(--lilac-mid);padding:7px 16px;border-radius:99px;font-size:12.5px;font-weight:800;margin-bottom:20px;letter-spacing:.2px}
+  .hero h1{font-family:var(--serif);font-size:clamp(34px,5.2vw,56px);line-height:1.06;letter-spacing:-.8px;max-width:920px;margin:0 auto 20px;color:var(--ink)}
+  .hero h1 em{font-style:italic;color:var(--lilac)}
+  .hero p.lead{font-size:clamp(16px,2vw,18.5px);color:var(--muted);max-width:740px;margin:0 auto 30px;line-height:1.65}
+  .hero-ctas{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+  .hero-micro{font-size:13px;color:var(--muted);max-width:680px;margin:0 auto}
+  .hero-micro strong{color:var(--ink)}
+  .trust-pills{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:26px auto 0;max-width:900px}
+  .tpill{background:var(--white);border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:12.5px;font-weight:600;color:var(--ink);box-shadow:0 3px 10px rgba(72,48,125,.04)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:40px auto 0;max-width:960px}
+  .stat{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px 14px;box-shadow:0 6px 20px rgba(72,48,125,.05)}
+  .stat strong{display:block;font-family:var(--serif);font-size:30px;color:var(--lilac);line-height:1.1}
+  .stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+
+  /* Sections */
+  section{padding:68px 0;scroll-margin-top:110px}
+  .sec-head{text-align:center;max-width:740px;margin:0 auto 42px}
+  .kicker{font-size:11.5px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--lilac);margin-bottom:8px;display:inline-block}
+  .sec-head h2{font-family:var(--serif);font-size:clamp(28px,3.8vw,40px);line-height:1.12;margin-bottom:12px}
+  .sec-head p{color:var(--muted);font-size:16px}
+
+  /* Comparison Pain vs Solution */
+  .vs-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .vs-card{border-radius:22px;padding:30px;border:1px solid var(--line);background:var(--white);box-shadow:0 8px 24px rgba(72,48,125,.05)}
+  .vs-card.old{background:#FAF9FC;border-color:#E5E1EE}
+  .vs-card.new{background:linear-gradient(180deg,#FFFFFF 0%,#F6F1FE 100%);border:2px solid var(--lilac);box-shadow:0 14px 36px rgba(109,76,187,.14)}
+  .vs-tag{display:inline-block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:4px 12px;border-radius:99px;margin-bottom:14px}
+  .vs-card.old .vs-tag{background:#EFEBF6;color:var(--muted)}
+  .vs-card.new .vs-tag{background:var(--lilac);color:#fff}
+  .vs-card h3{font-family:var(--serif);font-size:23px;margin-bottom:14px;line-height:1.2}
+  .vs-list{list-style:none;display:grid;gap:11px;font-size:14.5px}
+  .vs-list li{display:flex;align-items:flex-start;gap:10px}
+  .vs-card.old .vs-list li{color:var(--muted)}
+  .vs-card.new .vs-list li{color:var(--ink);font-weight:500}
+
+  /* Live 1:1 Interactive Demos */
+  .demo-stack{display:grid;gap:34px}
+  .demo-row{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:0 12px 34px rgba(72,48,125,.07)}
+  .demo-row.rev{grid-template-columns:1.15fr 1fr}
+  .demo-row.rev .demo-copy{order:2}
+  .demo-row.rev .demo-stage{order:1}
+  .demo-num{display:inline-flex;align-items:center;gap:6px;background:var(--lilac-soft);color:var(--lilac-dark);font-size:11.5px;font-weight:800;padding:5px 12px;border-radius:99px;margin-bottom:12px;text-transform:uppercase;letter-spacing:.7px}
+  .demo-copy h3{font-family:var(--serif);font-size:clamp(23px,2.8vw,31px);line-height:1.15;margin-bottom:12px}
+  .demo-copy p{color:var(--muted);font-size:15px;margin-bottom:16px}
+  .demo-bullets{list-style:none;display:grid;gap:9px;margin-bottom:22px;font-size:14px}
+  .demo-bullets li{display:flex;align-items:flex-start;gap:8px;color:var(--ink)}
+  .demo-bullets li b{color:var(--lilac);font-weight:800}
+
+  /* Shared App Window Frame (1:1 to app.vineaterapia.com) */
+  .app-win{background:#F7F4FC;border:1px solid #DFD3F8;border-radius:18px;overflow:hidden;box-shadow:0 16px 38px rgba(42,33,66,.12)}
+  .app-bar{background:#FFFFFF;border-bottom:1px solid #E6DDF5;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .app-dots{display:flex;gap:5px}
+  .app-dots i{width:9px;height:9px;border-radius:50%;display:block}
+  .app-dots i:nth-child(1){background:#F87171}
+  .app-dots i:nth-child(2){background:#FBBF24}
+  .app-dots i:nth-child(3){background:#34D399}
+  .app-url{font-size:11px;font-weight:700;color:var(--muted);background:#F7F4FC;border:1px solid #E6DDF5;padding:3px 10px;border-radius:99px}
+  .app-live{font-size:10.5px;font-weight:800;color:var(--emerald);background:var(--emerald-soft);padding:3px 8px;border-radius:99px;display:inline-flex;align-items:center;gap:5px}
+  .app-live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--emerald);animation:pulseDot 1.6s infinite}
+  @keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.35)}}
+  .app-body{padding:16px;font-size:12.5px}
+
+  /* Demo 1: DSM-5 */
+  .dsm-note{background:#fff;border:1px solid #E6DDF5;border-radius:12px;padding:12px;margin-bottom:12px}
+  .dsm-note-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:11px;color:var(--muted);font-weight:700}
+  .dsm-text{font-size:12.5px;color:var(--ink);line-height:1.55;min-height:60px}
+  .dsm-hl{background:#EDE6FA;color:var(--lilac-dark);padding:1px 4px;border-radius:4px;font-weight:700;transition:.3s}
+  .dsm-panel{background:#fff;border:1.5px solid #DFD3F8;border-radius:12px;padding:12px}
+  .dsm-panel-title{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--lilac);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+  .dsm-chips{display:flex;flex-wrap:wrap;gap:6px;min-height:58px}
+  .dsm-chip{font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:99px;border:1px solid #DFD3F8;background:#FAF8FE;color:var(--ink);opacity:0;transform:translateY(6px);transition:all .4s ease}
+  .dsm-chip.on{opacity:1;transform:translateY(0)}
+  .dsm-chip.high{background:#FEF3C7;border-color:#FCD34D;color:#92400E}
+  .dsm-chip.mid{background:#EDE6FA;border-color:#CBBCE8;color:#56389E}
+  .dsm-warn{margin-top:8px;font-size:10.5px;color:var(--muted);background:#FAF8FE;padding:6px 9px;border-radius:8px;border:1px dashed #DFD3F8}
+
+  /* Demo 2: Informes MSE / ESA */
+  .mse-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+  .mse-item{background:#fff;border:1px solid #E6DDF5;border-radius:10px;padding:9px 10px;display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;color:var(--muted);transition:.25s}
+  .mse-item.checked{border-color:var(--lilac);background:#F5F0FD;color:var(--ink)}
+  .mse-box{width:16px;height:16px;border-radius:5px;border:1.5px solid #CBBCE8;display:grid;place-items:center;font-size:10px;font-weight:800;color:#fff;flex-shrink:0;transition:.25s}
+  .mse-item.checked .mse-box{background:var(--lilac);border-color:var(--lilac)}
+  .mse-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1px solid #E6DDF5;border-radius:12px;padding:10px 12px}
+  .mse-btn{background:var(--lilac);color:#fff;font-size:11.5px;font-weight:700;padding:7px 13px;border-radius:9px;transition:.2s;white-space:nowrap}
+  .mse-btn.pulse{transform:scale(.95);background:var(--lilac-dark)}
+  .mse-pdf{margin-top:10px;background:#ECFDF5;border:1px solid #A7F3D0;border-radius:11px;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;opacity:0;transform:translateY(6px);transition:.35s}
+  .mse-pdf.show{opacity:1;transform:translateY(0)}
+  .mse-pdf strong{color:#065F46;font-size:12px;display:block}
+  .mse-pdf span{color:#047857;font-size:11px}
+
+  /* Demo 3: Historia Clínica 4 págs */
+  .hc-fields{display:grid;gap:8px;margin-bottom:12px}
+  .hc-field{background:#fff;border:1px solid #E6DDF5;border-radius:10px;padding:8px 11px}
+  .hc-field label{display:block;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:2px}
+  .hc-val{font-size:12px;font-weight:600;color:var(--ink);min-height:18px}
+  .hc-prog-wrap{background:#fff;border:1px solid #E6DDF5;border-radius:12px;padding:10px 12px}
+  .hc-prog-top{display:flex;justify-content:space-between;font-size:11px;font-weight:700;color:var(--ink);margin-bottom:6px}
+  .hc-track{height:7px;background:#EDE6FA;border-radius:99px;overflow:hidden}
+  .hc-fill{height:100%;width:0%;background:linear-gradient(90deg,#6D4CBB,#10B981);border-radius:99px;transition:width .5s ease}
+  .hc-pages{display:flex;gap:6px;margin-top:9px}
+  .hc-pg{flex:1;text-align:center;font-size:10px;font-weight:700;padding:5px 4px;border-radius:7px;background:#FAF8FE;border:1px solid #E6DDF5;color:var(--muted);transition:.3s}
+  .hc-pg.done{background:#EDE6FA;border-color:#CBBCE8;color:var(--lilac-dark)}
+
+  /* Demo 4: iPhone Lock Screen + Push Discreto */
+  .phone-shell{max-width:340px;margin:0 auto;background:linear-gradient(160deg,#251B3E 0%,#3F2B6B 55%,#5C3F99 100%);border-radius:30px;padding:16px 14px 18px;border:4px solid #1C1430;box-shadow:0 20px 44px rgba(42,33,66,.26);color:#fff}
+  .phone-notch{width:76px;height:14px;background:#140E24;border-radius:99px;margin:0 auto 10px}
+  .phone-clock{text-align:center;margin-bottom:14px}
+  .phone-clock strong{font-size:34px;font-weight:700;letter-spacing:-1px;display:block;line-height:1}
+  .phone-clock span{font-size:11px;color:#DDD2F7}
+  .push-stack{display:grid;gap:9px}
+  .push-card{background:rgba(255,255,255,.94);color:var(--ink);border-radius:16px;padding:11px 12px;box-shadow:0 8px 20px rgba(0,0,0,.22);opacity:.35;transform:scale(.97);transition:all .4s ease}
+  .push-card.active{opacity:1;transform:scale(1)}
+  .push-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;font-size:10.5px;color:var(--muted);font-weight:700}
+  .push-app{display:flex;align-items:center;gap:6px;color:var(--lilac-dark)}
+  .push-ico{width:18px;height:18px;border-radius:5px;background:linear-gradient(135deg,#7C5AC8,#5D3EA8);display:grid;place-items:center;color:#fff;font-size:10px}
+  .push-title{font-size:12px;font-weight:800;color:var(--ink)}
+  .push-body{font-size:11.5px;color:#4B3F68;line-height:1.4;margin-top:2px}
+  .push-priv{margin-top:11px;text-align:center;font-size:10.5px;color:#EDE6FA;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:6px 10px;border-radius:99px}
+
+  /* Mid Urgency Banner */
+  .urgency-band{background:linear-gradient(135deg,#2A2142 0%,#4B3282 100%);color:#fff;border-radius:26px;padding:42px 34px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;box-shadow:0 18px 46px rgba(42,33,66,.22)}
+  .urgency-band h2{font-family:var(--serif);font-size:clamp(24px,3.3vw,34px);line-height:1.15;margin-bottom:8px}
+  .urgency-band p{color:#DDD2F5;font-size:15px;max-width:600px}
+  .urgency-actions{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0}
+  .urgency-actions small{color:#D5C8F2;font-size:12px}
+
+  /* All Features Grid */
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .feat-card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 6px 20px rgba(72,48,125,.04);transition:.18s}
+  .feat-card:hover{transform:translateY(-4px);border-color:var(--lilac-mid);box-shadow:0 14px 30px rgba(72,48,125,.1)}
+  .feat-ico{width:42px;height:42px;border-radius:12px;background:var(--lilac-soft);display:grid;place-items:center;font-size:20px;margin-bottom:14px}
+  .feat-card h3{font-family:var(--serif);font-size:19px;margin-bottom:6px}
+  .feat-card p{font-size:14px;color:var(--muted)}
+
+  /* Pricing Section (Exact mirror of "Mi plan") */
+  .plans-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:940px;margin:0 auto}
+  .plan-card{border-radius:24px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+  .plan-card.soldout{background:#FAF9FC;border:2px solid #E6DDF5;opacity:.78}
+  .plan-card.pro{background:var(--white);border:2.5px solid var(--lilac);box-shadow:0 20px 50px rgba(109,76,187,.18)}
+  .plan-top-badges{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+  .pbadge{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.7px;padding:5px 12px;border-radius:99px}
+  .pbadge-gray{background:#E2E8F0;color:#475569}
+  .pbadge-purple{background:var(--lilac);color:#fff}
+  .pbadge-save{background:var(--emerald-soft);color:#047857}
+  .plan-card h3{font-family:var(--serif);font-size:27px;line-height:1.15}
+  .plan-desc{font-size:14px;color:var(--muted);margin-top:8px}
+  .plan-price-box{margin-top:20px;padding-bottom:20px;border-bottom:1px solid #EFE9FA}
+  .plan-old{font-size:13.5px;font-weight:600;color:#9589AF;text-decoration:line-through}
+  .plan-now{display:flex;align-items:baseline;gap:8px;margin-top:2px}
+  .plan-now strong{font-family:var(--serif);font-size:46px;line-height:1;color:var(--ink)}
+  .plan-card.soldout .plan-now strong{color:var(--muted)}
+  .plan-now span{font-size:14px;font-weight:700;color:var(--muted)}
+  .plan-sub{font-size:12.5px;color:var(--muted);margin-top:6px}
+  .plan-bonus{margin-top:12px;background:#F4EEFD;border:1px solid #DFD3F8;border-radius:12px;padding:10px 12px;font-size:12.5px;color:var(--lilac-dark);font-weight:700}
+  .plan-list{list-style:none;margin-top:20px;display:grid;gap:10px;font-size:14px}
+  .plan-list li{display:flex;align-items:flex-start;gap:9px}
+  .plan-list li span.chk{color:var(--emerald);font-weight:800;flex-shrink:0}
+  .plan-card.soldout .plan-list li span.chk{color:#94A3B8}
+  .plan-foot{margin-top:26px;display:grid;gap:10px}
+  .btn-disabled{width:100%;padding:14px;border-radius:14px;background:#E2E8F0;color:#64748B;font-weight:700;font-size:14.5px;cursor:not-allowed;text-align:center}
+  .plan-trial-link{text-align:center;font-size:13px;font-weight:700;color:var(--lilac);padding:6px}
+  .plan-trial-link:hover{text-decoration:underline}
+
+  /* FAQ */
+  .faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
+  details{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+  summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:15.5px}
+  summary::after{content:"+";font-size:20px;color:var(--lilac);font-weight:600}
+  details[open] summary::after{content:"−"}
+  details p{margin-top:10px;color:var(--muted);font-size:14.5px}
+
+  /* Final CTA */
+  .cta-final{background:linear-gradient(135deg,#2A2142,#4A3282);color:#fff;border-radius:26px;padding:54px 30px;text-align:center;box-shadow:0 22px 54px rgba(42,33,66,.24)}
+  .cta-final h2{font-family:var(--serif);font-size:clamp(28px,4vw,42px);line-height:1.12;max-width:760px;margin:0 auto 14px}
+  .cta-final p{color:#DDD2F5;max-width:600px;margin:0 auto 28px;font-size:16px}
+
+  footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:var(--muted);font-size:13.5px}
+  .mobile-cta{display:none}
+
+  @media(max-width:920px){
+    .nav-menu{display:none}
+    .vs-grid,.demo-row,.demo-row.rev,.plans-grid{grid-template-columns:1fr}
+    .demo-row.rev .demo-copy,.demo-row.rev .demo-stage{order:initial}
+    .feat-grid{grid-template-columns:repeat(2,1fr)}
+    .urgency-actions{align-items:flex-start}
+  }
+  @media(max-width:640px){
+    body{padding-bottom:80px}
+    .wrap{padding:0 16px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .feat-grid{grid-template-columns:1fr}
+    .demo-row{padding:22px 18px}
+    .mse-grid{grid-template-columns:1fr}
+    .btn-lg{width:100%}
+    .nav-actions .btn-outline{display:none}
+    .mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:70;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -8px 24px rgba(42,33,66,.12)}
+    .mobile-cta .btn{flex:1;padding:12px 14px;font-size:13.5px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h20"/><path d="M13 20V3.5a.5.5 0 0 0-.65-.48l-6 2A.5.5 0 0 0 6 5.5V20"/><circle cx="10" cy="12" r=".75" fill="#fff"/></svg></div>
+      <div><strong>Vine a Terapia</strong><span>Consultorio Online</span></div>
+    </a>
+    <nav class="nav-menu">
+      <a href="#demos">Verlo por dentro</a>
+      <a href="#incluye">Qué incluye</a>
+      <a href="#planes">Planes y oferta</a>
+      <a href="/recursos">Biblioteca</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-outline btn-sm" href="https://app.vineaterapia.com" target="_blank" rel="noopener">Prueba 14 días</a>
+      <a class="btn btn-sm" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Pro · $59.99</a>
+    </div>
+  </div>
+  <div class="promo-bar">
+    <div class="promo-inner">
+      <span>🔥 <strong>Oferta de lanzamiento (63% OFF):</strong> Consultorio Pro + Biblioteca (+1.000 fichas) por <span class="strike">$159.99</span> <strong>$59.99 USD/año</strong> (solo $5/mes) · Termina en</span>
+      <div class="timer" aria-label="Tiempo restante de oferta">
+        <span id="t-hrs">00</span>:<span id="t-min">14</span>:<span id="t-sec">59</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">⚡ Desarrollado por psicólogos · Para necesidades clínicas reales</div>
+    <h1>El consultorio online <em>más potente y completo</em> creado para psicólogos.</h1>
+    <p class="lead">Nacido desde la práctica clínica real para resolver lo que ninguna aplicación genérica te ofrecía: <strong>motor orientativo DSM-5</strong>, <strong>informes psicológicos automatizados</strong>, <strong>historia clínica oficial en PDF</strong>, <strong>recordatorios push discretos</strong> y <strong>+1.000 recursos terapéuticos</strong> integrados dentro de cada sesión.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-lg" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Consultorio Pro · <span class="strike">$159.99</span> $59.99 USD/año →</a>
+      <a class="btn btn-outline btn-lg" href="https://app.vineaterapia.com" target="_blank" rel="noopener">Probar 14 días gratis (sin tarjeta)</a>
+    </div>
+    <p class="hero-micro">Pago único anual equivalente a <strong>solo $5.00 USD/mes</strong> · Incluye acceso total a la Biblioteca Psicológica (valorada en $29.99 USD) · Activación inmediata en tu correo.</p>
+
+    <div class="trust-pills">
+      <span class="tpill">🔒 Cierre automático 30 min por seguridad clínica</span>
+      <span class="tpill">📱 Instalable en iPhone, Android, Mac y Windows</span>
+      <span class="tpill">📄 PDFs oficiales listos en 1 clic</span>
+      <span class="tpill">💳 Pago en tu moneda local vía Hotmart</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><strong>63% OFF</strong><span>Oferta de lanzamiento anual</span></div>
+      <div class="stat"><strong>+1.000</strong><span>Fichas y protocolos incluidos</span></div>
+      <div class="stat"><strong>1 clic</strong><span>Historia clínica e informes PDF</span></div>
+      <div class="stat"><strong>$5/mes</strong><span>Equivalente del plan anual Pro</span></div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ OTROS SISTEMAS NO ALCANZAN -->
+  <section style="padding-top:20px">
+    <div class="sec-head">
+      <span class="kicker">Hecho por psicólogos, no por software genérico</span>
+      <h2>Deja de parchar tu consulta con 5 herramientas distintas</h2>
+      <p>Otras plataformas fueron creadas para clínicas médicas o empresas y obligan al psicólogo a adaptarse. Vine a Terapia nació escuchando exactamente qué faltaba en la consulta diaria.</p>
+    </div>
+    <div class="vs-grid">
+      <div class="vs-card old">
+        <span class="vs-tag">Lo que hoy te quita horas</span>
+        <h3>Apps genéricas, Word, Excel y carpetas sueltas</h3>
+        <ul class="vs-list">
+          <li><span>✕</span><span>Notas de sesión en Word o Notion desconectadas de tus fichas y tu agenda.</span></li>
+          <li><span>✕</span><span>Horas cada semana redactando desde cero informes de Examen Mental o de apoyo emocional.</span></li>
+          <li><span>✕</span><span>Sesiones realizadas que nadie recuerda cobrar porque no hay seguimiento automático.</span></li>
+          <li><span>✕</span><span>Cero apoyo clínico para rastrear patrones sintomáticos a lo largo del proceso.</span></li>
+          <li><span>✕</span><span>Mensualidades caras en plataformas que ni siquiera incluyen material terapéutico.</span></li>
+        </ul>
+      </div>
+      <div class="vs-card new">
+        <span class="vs-tag">Vine a Terapia · Consultorio Pro</span>
+        <h3>Todo tu flujo clínico unido en un solo espacio</h3>
+        <ul class="vs-list">
+          <li><span>✓</span><span>Expedientes ilimitados con sesiones, verbatim, tareas, documentos y honorarios en un solo lugar.</span></li>
+          <li><span>✓</span><span><strong>Motor orientativo DSM-5</strong> que escanea tu proceso clínico y resalta indicadores clave.</span></li>
+          <li><span>✓</span><span><strong>Historia Clínica de 4 páginas e Informes Psicológicos</strong> generados automáticamente en PDF.</span></li>
+          <li><span>✓</span><span><strong>Notificaciones push discretas</strong> en tu celular (sin nombres de pacientes) + alertas de cobros pendientes.</span></li>
+          <li><span>✓</span><span><strong>+1.000 fichas y cuadernillos</strong> listos para adjuntar a cada sesión y enviar por WhatsApp.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 DEMOS EN VIVO 1:1 -->
+  <section id="demos">
+    <div class="sec-head">
+      <span class="kicker">Funcionamiento real por dentro</span>
+      <h2>Mira las 4 funciones que convierten tu consulta en otro nivel</h2>
+      <p>Estas vistas reproducen en vivo cómo trabaja Vine a Terapia con tus pacientes reales (datos ficticios de demostración).</p>
+    </div>
+
+    <div class="demo-stack">
+      <!-- DEMO 1: MOTOR DSM-5 -->
+      <div class="demo-row">
+        <div class="demo-copy">
+          <span class="demo-num">01 · Exclusivo de Vine a Terapia</span>
+          <h3>Motor orientativo de síntomas y conductas (DSM-5)</h3>
+          <p>Mientras registras el motivo de consulta y el verbatim de cada sesión, el motor analiza automáticamente <strong>23 categorías clínicas</strong> y destaca indicadores recurrentes para que no se te escape ningún patrón entre sesiones.</p>
+          <ul class="demo-bullets">
+            <li><b>✓</b><span>Escanea la ficha clínica completa y todas las sesiones del paciente en segundos.</span></li>
+            <li><b>✓</b><span>Agrupa indicadores orientativos claros para apoyar tu formulación clínica (TCC y psicodinámica).</span></li>
+            <li><b>✓</b><span>100% privado en tu navegador, con resguardo ético y criterio profesional del psicólogo.</span></li>
+          </ul>
+          <a class="btn btn-sm" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Quiero esta herramienta en mi consultorio →</a>
+        </div>
+        <div class="demo-stage">
+          <div class="app-win">
+            <div class="app-bar">
+              <div class="app-dots"><i></i><i></i><i></i></div>
+              <span class="app-url">app.vineaterapia.com · Paciente: Camila R.</span>
+              <span class="app-live">Escaneo en vivo</span>
+            </div>
+            <div class="app-body">
+              <div class="dsm-note">
+                <div class="dsm-note-head">
+                  <span>📝 Verbatim · Sesión N° 4</span>
+                  <span style="color:var(--lilac)">Análisis automático</span>
+                </div>
+                <div class="dsm-text" id="demo-dsm-text"></div>
+              </div>
+              <div class="dsm-panel">
+                <div class="dsm-panel-title">
+                  <span>🧠 Indicadores orientativos DSM-5 detectados</span>
+                  <span id="demo-dsm-count" style="color:var(--emerald)">0 activos</span>
+                </div>
+                <div class="dsm-chips" id="demo-dsm-chips">
+                  <span class="dsm-chip high" data-step="1">⚠️ Ansiedad generalizada · 3 coincidencias</span>
+                  <span class="dsm-chip mid" data-step="2">🔄 Rumiación y preocupación excesiva</span>
+                  <span class="dsm-chip mid" data-step="3">🌙 Alteración del sueño / insomnio</span>
+                  <span class="dsm-chip mid" data-step="4">⚡ Tensión somática e hipervigilancia</span>
+                </div>
+                <div class="dsm-warn">ℹ️ Herramienta orientativa de apoyo clínico; no sustituye el diagnóstico del profesional.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEMO 2: INFORMES PSICOLÓGICOS AUTOMATIZADOS -->
+      <div class="demo-row rev">
+        <div class="demo-copy">
+          <span class="demo-num">02 · Ahorra horas de redacción</span>
+          <h3>Informes psicológicos automatizados en PDF profesional</h3>
+          <p>Olvídate de pasar domingos formateando documentos en Word. Marca los dominios clínicos evaluados y genera en un clic tu <strong>Examen del Estado Mental (MSE)</strong> o <strong>Informe Psicológico de Mascota de Apoyo Emocional</strong> con tu firma y datos profesionales.</p>
+          <ul class="demo-bullets">
+            <li><b>✓</b><span>Redacción clínica estructurada automáticamente según los criterios seleccionados.</span></li>
+            <li><b>✓</b><span>Se guarda automáticamente en la carpeta <em>Documentos</em> del expediente con fecha y hora.</span></li>
+            <li><b>✓</b><span>Listo para revisar, imprimir o entregar al paciente con estética editorial impecable.</span></li>
+          </ul>
+          <a class="btn btn-sm" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Informes Automatizados · $59.99/año →</a>
+        </div>
+        <div class="demo-stage">
+          <div class="app-win">
+            <div class="app-bar">
+              <div class="app-dots"><i></i><i></i><i></i></div>
+              <span class="app-url">Informes Psicológicos · Examen Mental (MSE)</span>
+              <span class="app-live">Auto-PDF</span>
+            </div>
+            <div class="app-body">
+              <div class="mse-grid" id="demo-mse-grid">
+                <div class="mse-item" data-mse="1"><span class="mse-box">✓</span><span>1. Apariencia y actitud</span></div>
+                <div class="mse-item" data-mse="2"><span class="mse-box">✓</span><span>2. Afecto y estado de ánimo</span></div>
+                <div class="mse-item" data-mse="3"><span class="mse-box">✓</span><span>3. Pensamiento y lenguaje</span></div>
+                <div class="mse-item" data-mse="4"><span class="mse-box">✓</span><span>4. Juicio e introspección</span></div>
+              </div>
+              <div class="mse-bar">
+                <div>
+                  <strong style="font-size:12px;color:var(--ink);display:block">Informe estructurado listo</strong>
+                  <span style="font-size:11px;color:var(--muted)" id="demo-mse-status">Evaluando dominios clínicos…</span>
+                </div>
+                <span class="mse-btn" id="demo-mse-btn">📄 Generar PDF</span>
+              </div>
+              <div class="mse-pdf" id="demo-mse-pdf">
+                <div>
+                  <strong>✅ examen-del-estado-mental.pdf generado</strong>
+                  <span>Guardado en el expediente · Con tus datos profesionales</span>
+                </div>
+                <span style="font-size:11px;font-weight:800;color:#065F46">⬇️ Listo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEMO 3: HISTORIA CLÍNICA AUTOMATIZADA -->
+      <div class="demo-row">
+        <div class="demo-copy">
+          <span class="demo-num">03 · Expediente impecable desde la sesión 1</span>
+          <h3>Historia clínica oficial de 4 páginas auto-rellenable</h3>
+          <p>Registra una sola vez los datos personales, motivo de consulta, antecedentes y objetivos de tu paciente. Cuando necesites el expediente formal, el sistema compila automáticamente el <strong>PDF oficial de 4 páginas</strong> y el <strong>Informe de Alta Terapéutico</strong>.</p>
+          <ul class="demo-bullets">
+            <li><b>✓</b><span>Cero doble trabajo: los datos del paciente rellenan automáticamente cada sección.</span></li>
+            <li><b>✓</b><span>Incluye Ficha de Objetivos Terapéuticos y exportación anonimizada de sesiones en texto.</span></li>
+            <li><b>✓</b><span>Respaldo profesional ordenado para auditorías, derivaciones o archivo personal.</span></li>
+          </ul>
+          <a class="btn btn-sm" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Ordenar mis expedientes hoy →</a>
+        </div>
+        <div class="demo-stage">
+          <div class="app-win">
+            <div class="app-bar">
+              <div class="app-dots"><i></i><i></i><i></i></div>
+              <span class="app-url">Expediente · Historia Clínica Oficial</span>
+              <span class="app-live">4 páginas PDF</span>
+            </div>
+            <div class="app-body">
+              <div class="hc-fields">
+                <div class="hc-field">
+                  <label>Paciente y motivo de consulta</label>
+                  <div class="hc-val" id="demo-hc-1"></div>
+                </div>
+                <div class="hc-field">
+                  <label>Antecedentes y red de apoyo</label>
+                  <div class="hc-val" id="demo-hc-2"></div>
+                </div>
+                <div class="hc-field">
+                  <label>Objetivos terapéuticos iniciales</label>
+                  <div class="hc-val" id="demo-hc-3"></div>
+                </div>
+              </div>
+              <div class="hc-prog-wrap">
+                <div class="hc-prog-top">
+                  <span id="demo-hc-label">Compilando Historia Clínica Oficial…</span>
+                  <span id="demo-hc-pct" style="color:var(--lilac)">0%</span>
+                </div>
+                <div class="hc-track"><div class="hc-fill" id="demo-hc-fill"></div></div>
+                <div class="hc-pages">
+                  <div class="hc-pg" data-pg="1">Pág. 1 · Admisión</div>
+                  <div class="hc-pg" data-pg="2">Pág. 2 · Historia</div>
+                  <div class="hc-pg" data-pg="3">Pág. 3 · Evaluación</div>
+                  <div class="hc-pg" data-pg="4">Pág. 4 · Plan</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEMO 4: RECORDATORIOS INTELIGENTES -->
+      <div class="demo-row rev">
+        <div class="demo-copy">
+          <span class="demo-num">04 · Cero olvidos y cero cobros perdidos</span>
+          <h3>Recordatorios push discretos, cobros y Google Calendar</h3>
+          <p>Recibe avisos directamente en la pantalla de tu celular —incluso con la app cerrada— con la anticipación que tú elijas (10 min, 15 min, 30 min, 1 h, 2 h o 1 día antes) y <strong>sin exponer jamás nombres de pacientes</strong>.</p>
+          <ul class="demo-bullets">
+            <li><b>✓</b><span><strong>Privacidad en pantalla bloqueada:</strong> solo textos clínicos discretos, nunca nombres.</span></li>
+            <li><b>✓</b><span><strong>Control de cobros pendientes:</strong> al cerrar una sesión sin pagar, te recuerda cobrar en los días que definas.</span></li>
+            <li><b>✓</b><span><strong>Inteligencia con Google Calendar:</strong> sincroniza con 1 clic y apaga avisos duplicados si prefieres usar Calendar.</span></li>
+          </ul>
+          <a class="btn btn-sm" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Consultorio Pro con 63% OFF →</a>
+        </div>
+        <div class="demo-stage">
+          <div class="phone-shell">
+            <div class="phone-notch"></div>
+            <div class="phone-clock">
+              <strong>09:45</strong>
+              <span>Martes · Pantalla bloqueada</span>
+            </div>
+            <div class="push-stack" id="demo-push-stack">
+              <div class="push-card active" data-push="0">
+                <div class="push-top">
+                  <span class="push-app"><span class="push-ico">🚪</span> Vine a Terapia</span>
+                  <span>ahora</span>
+                </div>
+                <div class="push-title">Sesión próxima</div>
+                <div class="push-body">Tienes una sesión programada en 15 minutos. Toca para abrir tu consultorio.</div>
+              </div>
+              <div class="push-card" data-push="1">
+                <div class="push-top">
+                  <span class="push-app"><span class="push-ico">💳</span> Vine a Terapia</span>
+                  <span>hace 2 min</span>
+                </div>
+                <div class="push-title">Cobros pendientes</div>
+                <div class="push-body">Tienes 2 sesiones recientes marcadas como no pagadas. Toca para revisar.</div>
+              </div>
+              <div class="push-card" data-push="2">
+                <div class="push-top">
+                  <span class="push-app"><span class="push-ico">📅</span> Google Calendar</span>
+                  <span>sincronizado</span>
+                </div>
+                <div class="push-title">Recordatorios sin duplicados</div>
+                <div class="push-body">Enlace de pago y recordatorio automático listos para ti y tu paciente.</div>
+              </div>
+            </div>
+            <div class="push-priv">🔒 100% discreto · Nunca muestra nombres de pacientes</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECORDATORIO INTERMEDIO DE URGENCIA -->
+  <section style="padding:18px 0 36px">
+    <div class="urgency-band">
+      <div>
+        <span style="display:inline-block;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;margin-bottom:10px">⏳ Cupos de lanzamiento limitados</span>
+        <h2>El plan Esencial ya se agotó. Asegura hoy tu Consultorio Pro + Biblioteca con 63% OFF.</h2>
+        <p>Por <span class="strike">$159.99</span> <strong>$59.99 USD al año</strong> (literalmente $5/mes) te llevas todo el consultorio online más los +1.000 recursos terapéuticos integrados.</p>
+      </div>
+      <div class="urgency-actions">
+        <a class="btn btn-white btn-lg" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Consultorio Pro ahora →</a>
+        <small>O <a href="https://app.vineaterapia.com" target="_blank" rel="noopener" style="text-decoration:underline;color:#fff">pruébalo 14 días gratis aquí</a></small>
+      </div>
+    </div>
+  </section>
+
+  <!-- TODO LO DEMÁS QUE INCLUYE -->
+  <section id="incluye">
+    <div class="sec-head">
+      <span class="kicker">Ecosistema clínico completo</span>
+      <h2>Y todo esto ya viene incluido dentro de tu membresía Pro</h2>
+      <p>Cada detalle fue pensado para ahorrarte tiempo administrativo y elevar la experiencia de tus pacientes.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <div class="feat-ico">📚</div>
+        <h3>Biblioteca (+1.000 PDFs) integrada</h3>
+        <p>Busca y adjunta fichas, registros y cuadernillos directo dentro de cada sesión sin salir de la app.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">💬</div>
+        <h3>Envío de tareas por WhatsApp</h3>
+        <p>Comparte instrucciones, enlaces de pago y recordatorios de cita a tus pacientes en un solo clic.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">💰</div>
+        <h3>Finanzas y control de honorarios</h3>
+        <p>Visualiza ingresos del mes, sesiones pendientes de cobrar y exporta tu resumen a Excel (CSV).</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">🎓</div>
+        <h3>Alta Clínica e Informe de Alta</h3>
+        <p>Cierra procesos terapéuticos con un Informe de Alta profesional en PDF listo para entregar.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">🔐</div>
+        <h3>Seguridad clínica real</h3>
+        <p>Cierre automático tras 30 minutos de inactividad y acceso protegido para resguardar cada expediente.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-ico">📲</div>
+        <h3>App instalable en tu celular</h3>
+        <p>Instálalo en tu pantalla de inicio en iPhone o Android como app nativa y trabaja desde cualquier lugar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANES (ESPEJO EXACTO DE "MI PLAN") -->
+  <section id="planes">
+    <div class="sec-head">
+      <span class="kicker">Oferta de lanzamiento · Pago único anual</span>
+      <h2>Invierte hoy menos que el valor de una sola sesión al año</h2>
+      <p>Sin mensualidades sorpresas ni costos ocultos. Acceso inmediato tras confirmar tu pago en Hotmart.</p>
+    </div>
+
+    <div class="plans-grid">
+      <!-- Plan 1: Esencial (Agotado) -->
+      <div class="plan-card soldout">
+        <div>
+          <div class="plan-top-badges">
+            <span class="pbadge pbadge-gray">Membresías agotadas</span>
+            <span class="pbadge pbadge-gray">Cupos agotados</span>
+          </div>
+          <h3>Consultorio Esencial</h3>
+          <p class="plan-desc">Todo lo necesario para llevar tus pacientes, historias clínicas, agenda y honorarios en orden.</p>
+          <div class="plan-price-box">
+            <p class="plan-old">Antes: $99.99 USD / año</p>
+            <div class="plan-now">
+              <strong>$39.99</strong>
+              <span>USD / año</span>
+            </div>
+            <p class="plan-sub">Actualmente sin cupos disponibles</p>
+          </div>
+          <ul class="plan-list">
+            <li><span class="chk">✓</span><span>Pacientes y expedientes clínicos ilimitados</span></li>
+            <li><span class="chk">✓</span><span>Historia Clínica oficial en PDF auto-rellenable</span></li>
+            <li><span class="chk">✓</span><span>Registro de sesiones, Verbatim e Informe de Alta en PDF</span></li>
+            <li><span class="chk">✓</span><span>Agenda interactiva, recordatorios WhatsApp y Google Calendar</span></li>
+            <li><span class="chk">✓</span><span>Panel de Finanzas, control de pagos y exportación a Excel (CSV)</span></li>
+          </ul>
+        </div>
+        <div class="plan-foot">
+          <div class="btn-disabled">Membresías agotadas</div>
+        </div>
+      </div>
+
+      <!-- Plan 2: Pro + Biblioteca (Disponible · Más elegido) -->
+      <div class="plan-card pro">
+        <div>
+          <div class="plan-top-badges">
+            <span class="pbadge pbadge-purple">Disponible · Más elegido</span>
+            <span class="pbadge pbadge-save">Ahorras 63%</span>
+          </div>
+          <h3>Consultorio Pro + Biblioteca</h3>
+          <p class="plan-desc">Tu consultorio completo con acceso integrado a toda la Biblioteca Psicológica de Vine a Terapia.</p>
+          <div class="plan-price-box">
+            <p class="plan-old">Antes: $159.99 USD / año</p>
+            <div class="plan-now">
+              <strong>$59.99</strong>
+              <span>USD / año</span>
+            </div>
+            <p class="plan-sub">Pago único anual · Equivale a solo <strong>$5.00 USD/mes</strong></p>
+            <div class="plan-bonus">🎁 Incluye GRATIS toda la Biblioteca Psicológica (+1.000 PDFs, valorada en $29.99 USD)</div>
+          </div>
+          <ul class="plan-list">
+            <li><span class="chk">✓</span><span><strong>Todo lo incluido en Consultorio Esencial</strong> (pacientes ilimitados)</span></li>
+            <li><span class="chk">✓</span><span><strong>Motor orientativo DSM-5</strong> en el análisis de expedientes y sesiones</span></li>
+            <li><span class="chk">✓</span><span><strong>Informes Psicológicos automatizados</strong> (MSE y Apoyo Emocional) en PDF</span></li>
+            <li><span class="chk">✓</span><span><strong>Notificaciones push discretas</strong> en celular + alertas de cobros pendientes</span></li>
+            <li><span class="chk">✓</span><span><strong>Acceso completo a la Biblioteca Psicológica (+1.000 recursos)</strong> y cuadernillos</span></li>
+            <li><span class="chk">✓</span><span>Selector de recursos integrado dentro de cada sesión + actualizaciones mensuales</span></li>
+          </ul>
+        </div>
+        <div class="plan-foot">
+          <a class="btn btn-lg" style="width:100%;border-radius:14px" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Consultorio Pro ahora →</a>
+          <a class="plan-trial-link" href="https://app.vineaterapia.com" target="_blank" rel="noopener">¿Prefieres probarlo primero? Inicia 14 días gratis sin tarjeta →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="sec-head">
+      <span class="kicker">Preguntas frecuentes</span>
+      <h2>Resuelve tus dudas antes de entrar</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿Cómo se activa mi cuenta Pro después de pagar en Hotmart?</summary>
+        <p>Es 100% automático. Apenas se confirma tu pago en Hotmart, nuestro sistema activa tu plan anual Pro + Biblioteca con el correo que usaste en la compra. Solo entras a <strong>app.vineaterapia.com</strong> y todo aparece desbloqueado al instante.</p>
+      </details>
+      <details>
+        <summary>¿Qué incluye la prueba gratuita de 14 días?</summary>
+        <p>Te permite crear tu cuenta sin ingresar tarjeta de crédito, registrar 1 paciente completo y probar las fichas clínicas esenciales, sesiones, agenda y notificaciones. Cuando quieras desbloquear pacientes ilimitados y los +1.000 recursos de la Biblioteca, activas el plan Pro.</p>
+      </details>
+      <details>
+        <summary>¿Funciona en mi celular iPhone, Android y en mi computadora?</summary>
+        <p>Sí. Funciona desde cualquier navegador moderno en Mac, Windows, iPhone y Android, y además puedes agregarla a la pantalla de inicio de tu teléfono para usarla como aplicación con notificaciones push discretas.</p>
+      </details>
+      <details>
+        <summary>¿Los datos de mis pacientes están seguros y privados?</summary>
+        <p>Sí. Cada psicólogo accede únicamente a sus propios expedientes con seguridad por fila en base de datos, cierre de sesión automático tras 30 minutos de inactividad y notificaciones push que jamás muestran nombres ni información clínica en la pantalla bloqueada.</p>
+      </details>
+      <details>
+        <summary>¿Puedo pagar en mi moneda local o desde Venezuela?</summary>
+        <p>Hotmart convierte automáticamente el precio a tu moneda local en casi toda Latinoamérica, EE. UU. y Europa. Si te encuentras en Venezuela o prefieres otro medio de pago, escríbenos a <a href="mailto:hola@vineaterapia.com" style="color:var(--lilac);font-weight:700">hola@vineaterapia.com</a> y te ayudamos a activarlo el mismo día.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section style="padding-top:16px">
+    <div class="cta-final">
+      <h2>Tu clínica merece una herramienta a la altura de tu trabajo</h2>
+      <p>Aprovecha hoy el precio especial de lanzamiento (<span class="strike">$159.99</span> <strong>$59.99 USD/año</strong>) y lleva tu consultorio, tus informes y tus +1.000 fichas en un solo lugar.</p>
+      <div class="hero-ctas" style="margin-bottom:0">
+        <a class="btn btn-white btn-lg" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Consultorio Pro · $59.99 USD/año →</a>
+        <a class="btn btn-lg" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);box-shadow:none" href="https://app.vineaterapia.com" target="_blank" rel="noopener">Probar 14 días gratis</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Vine a Terapia</strong> · <a href="/">Inicio</a> · <a href="/recursos">Biblioteca (+1.000 fichas)</a> · <a href="https://app.vineaterapia.com" target="_blank" rel="noopener">Ingresar a la App</a> · <a href="mailto:hola@vineaterapia.com" style="color:var(--lilac);font-weight:700">hola@vineaterapia.com</a>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Pro · <span class="strike">$159.99</span> $59.99/año →</a>
+</div>
+
+<script>
+// 1) Contador regresivo de oferta de lanzamiento
+(function(){
+  const KEY='vat_consultorio_promo_end', DUR=15*60*1000;
+  let end=Number(localStorage.getItem(KEY)||0);
+  if(!end||end<Date.now()){end=Date.now()+DUR;localStorage.setItem(KEY,end);}
+  const h=document.getElementById('t-hrs'), m=document.getElementById('t-min'), s=document.getElementById('t-sec');
+  function tick(){
+    let diff=Math.max(0,end-Date.now());
+    if(diff===0){end=Date.now()+DUR;localStorage.setItem(KEY,end);diff=DUR;}
+    const sec=Math.floor(diff/1000);
+    h.textContent=String(Math.floor(sec/3600)).padStart(2,'0');
+    m.textContent=String(Math.floor((sec%3600)/60)).padStart(2,'0');
+    s.textContent=String(sec%60).padStart(2,'0');
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+// 2) Demo 1: Motor DSM-5 animado en bucle
+(function(){
+  const txtEl=document.getElementById('demo-dsm-text');
+  const cntEl=document.getElementById('demo-dsm-count');
+  const chips=Array.from(document.querySelectorAll('#demo-dsm-chips .dsm-chip'));
+  const frames=[
+    { html:'«Últimamente siento una <span class="dsm-hl">preocupación constante</span> que no logro apagar en todo el día…»', count:1 },
+    { html:'«Últimamente siento una <span class="dsm-hl">preocupación constante</span> y paso horas <span class="dsm-hl">dándole vueltas a escenarios catastróficos</span>…»', count:2 },
+    { html:'«Paso horas <span class="dsm-hl">dándole vueltas a todo</span> y llevo semanas con <span class="dsm-hl">dificultad para conciliar el sueño</span> casi todas las noches…»', count:3 },
+    { html:'«Me despierto con <span class="dsm-hl">tensión muscular, palpitaciones y alerta constante</span>, incluso cuando intento descansar.»', count:4 }
+  ];
+  let idx=0;
+  function step(){
+    const f=frames[idx];
+    if(txtEl) txtEl.innerHTML=f.html;
+    if(cntEl) cntEl.textContent=f.count + (f.count===1 ? ' activo' : ' activos');
+    chips.forEach((c,i)=>c.classList.toggle('on', i < f.count));
+    idx=(idx+1)%frames.length;
+  }
+  step(); setInterval(step, 2400);
+})();
+
+// 3) Demo 2: Informes Psicológicos Automatizados (MSE)
+(function(){
+  const items=Array.from(document.querySelectorAll('#demo-mse-grid .mse-item'));
+  const statusEl=document.getElementById('demo-mse-status');
+  const btnEl=document.getElementById('demo-mse-btn');
+  const pdfEl=document.getElementById('demo-mse-pdf');
+  let stepIdx=0;
+  function tick(){
+    stepIdx=(stepIdx+1)%7;
+    items.forEach((el,i)=>el.classList.toggle('checked', i < Math.min(stepIdx,4)));
+    if(stepIdx<=4){
+      if(statusEl) statusEl.textContent=`${stepIdx} de 4 dominios seleccionados…`;
+      btnEl?.classList.remove('pulse');
+      pdfEl?.classList.remove('show');
+    }else if(stepIdx===5){
+      if(statusEl) statusEl.textContent='Compilando informe clínico en PDF…';
+      btnEl?.classList.add('pulse');
+      pdfEl?.classList.remove('show');
+    }else{
+      if(statusEl) statusEl.textContent='Informe guardado en el expediente';
+      btnEl?.classList.remove('pulse');
+      pdfEl?.classList.add('show');
+    }
+  }
+  tick(); setInterval(tick, 1300);
+})();
+
+// 4) Demo 3: Historia Clínica Oficial 4 páginas
+(function(){
+  const f1=document.getElementById('demo-hc-1');
+  const f2=document.getElementById('demo-hc-2');
+  const f3=document.getElementById('demo-hc-3');
+  const lbl=document.getElementById('demo-hc-label');
+  const pct=document.getElementById('demo-hc-pct');
+  const fill=document.getElementById('demo-hc-fill');
+  const pgs=Array.from(document.querySelectorAll('.hc-pg'));
+  const states=[
+    { a:'Camila R. · Episodios de ansiedad y sobrecarga emocional', b:'', c:'', p:25, t:'Completando Página 1 (Admisión)…', d:1 },
+    { a:'Camila R. · Episodios de ansiedad y sobrecarga emocional', b:'Sin antecedentes médicos relevantes · Red de apoyo familiar activa', c:'', p:55, t:'Completando Página 2 (Historia clínica)…', d:2 },
+    { a:'Camila R. · Episodios de ansiedad y sobrecarga emocional', b:'Sin antecedentes médicos relevantes · Red de apoyo familiar activa', c:'Regulación emocional, reestructuración cognitiva y manejo de límites', p:85, t:'Completando Página 3 (Evaluación)…', d:3 },
+    { a:'Camila R. · Episodios de ansiedad y sobrecarga emocional', b:'Sin antecedentes médicos relevantes · Red de apoyo familiar activa', c:'Regulación emocional, reestructuración cognitiva y manejo de límites', p:100, t:'✅ Historia Clínica Oficial (4 págs.) lista en PDF', d:4 }
+  ];
+  let idx=0;
+  function tick(){
+    const st=states[idx];
+    if(f1) f1.textContent=st.a;
+    if(f2) f2.textContent=st.b || 'Completando…';
+    if(f3) f3.textContent=st.c || 'Completando…';
+    if(lbl) lbl.textContent=st.t;
+    if(pct) pct.textContent=st.p + '%';
+    if(fill) fill.style.width=st.p + '%';
+    pgs.forEach((p,i)=>p.classList.toggle('done', i < st.d));
+    idx=(idx+1)%states.length;
+  }
+  tick(); setInterval(tick, 1900);
+})();
+
+// 5) Demo 4: iPhone Push Discreto rotando foco
+(function(){
+  const cards=Array.from(document.querySelectorAll('#demo-push-stack .push-card'));
+  let idx=0;
+  setInterval(()=>{
+    idx=(idx+1)%cards.length;
+    cards.forEach((c,i)=>c.classList.toggle('active', i===idx));
+  }, 2400);
+})();
+</script>
+</body>
+</html>
