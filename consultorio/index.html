@@ -13,7 +13,7 @@
 </script>
 <title>Consultorio Online Pro + Biblioteca — Vine a Terapia</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<meta name="description" content="El consultorio online más potente y completo desarrollado por psicólogos: motor orientativo DSM-5, informes psicológicos automatizados, historia clínica en PDF, recordatorios push discretos y +1.000 recursos terapéuticos." />
+<meta name="description" content="El consultorio online desarrollado por psicólogos: 20 escalas clínicas validadas con corrección automática y evolución, pre-consulta con firma digital y PDF, motor orientativo DSM-5, historia clínica y +1.000 recursos terapéuticos." />
 <style>
   :root{
     --lilac:#6D4CBB;--lilac-dark:#56389E;--lilac-soft:#EDE6FA;--lilac-mid:#DFD3F8;
@@ -267,6 +267,68 @@
   .cta-final h2{font-family:var(--serif);font-size:clamp(28px,4vw,42px);line-height:1.12;max-width:760px;margin:0 auto 14px}
   .cta-final p{color:#DDD2F5;max-width:600px;margin:0 auto 28px;font-size:16px}
 
+  /* Nuevas Demos: Escalas Clínicas (20) y Pre-consulta con Firma Digital */
+  .demo-row.featured-update{border:2px solid var(--lilac);background:linear-gradient(180deg,#FFFFFF 0%,#FAF7FF 100%);box-shadow:0 18px 46px rgba(109,76,187,.14)}
+  .demo-num.new-badge{background:linear-gradient(135deg,#6D4CBB,#4C2E96);color:#fff}
+  .time-save-box{display:flex;align-items:center;gap:12px;background:var(--emerald-soft);border:1px solid #A7F3D0;border-radius:14px;padding:11px 14px;margin-bottom:18px}
+  .time-save-ico{width:34px;height:34px;border-radius:10px;background:#059669;color:#fff;display:grid;place-items:center;font-size:16px;flex-shrink:0}
+  .time-save-box strong{display:block;font-size:13px;color:#065F46;line-height:1.25}
+  .time-save-box span{display:block;font-size:12px;color:#047857;line-height:1.35}
+  .demo-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:9px 12px;background:#F4EFFC;border-bottom:1px solid #E6DDF5}
+  .demo-tab{font-size:10.5px;font-weight:700;color:var(--muted);padding:6px 5px;border-radius:8px;text-align:center;transition:.2s;border:1px solid transparent}
+  .demo-tab:hover{background:#fff;color:var(--lilac-dark)}
+  .demo-tab.active{background:var(--lilac);color:#fff;box-shadow:0 3px 10px rgba(109,76,187,.25)}
+  .demo-pane{display:none;animation:fadePane .35s ease}
+  .demo-pane.active{display:block}
+  @keyframes fadePane{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+  .wa-pill{display:inline-flex;align-items:center;gap:6px;background:#25D366;color:#fff;font-size:11px;font-weight:700;padding:6px 11px;border-radius:8px}
+  .wa-pill svg{width:13px;height:13px;flex-shrink:0}
+  .copy-pill{display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #A7F3D0;color:#065F46;font-size:11px;font-weight:700;padding:6px 10px;border-radius:8px}
+  .sc-card{background:#fff;border:1px solid #E6DDF5;border-radius:12px;padding:12px}
+  .sc-q{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 9px;border-radius:9px;border:1px solid #EDE6FA;background:#FAF8FE;margin-bottom:6px;font-size:11.5px}
+  .sc-q:last-child{margin-bottom:0}
+  .sc-ans{font-size:10.5px;font-weight:800;color:var(--lilac-dark);background:#EDE6FA;padding:3px 8px;border-radius:99px;white-space:nowrap}
+  .sc-bar-track{height:8px;background:#EFEAF8;border-radius:99px;overflow:hidden;margin:6px 0 8px}
+  .sc-bar-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#F59E0B,#EF4444)}
+  .sc-driver{display:flex;justify-content:space-between;gap:8px;font-size:11px;padding:5px 8px;background:#FAF8FE;border:1px solid #EDE6FA;border-radius:8px;margin-top:5px}
+  .sc-driver b{color:var(--lilac-dark)}
+
+  /* Vitrina de las 20 Escalas */
+  .scales-showcase{background:var(--white);border:1.5px solid var(--lilac-mid);border-radius:26px;padding:32px;box-shadow:0 14px 38px rgba(72,48,125,.08)}
+  .scales-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:18px}
+  .scales-top h3{font-family:var(--serif);font-size:clamp(22px,2.6vw,30px);line-height:1.15;color:var(--ink)}
+  .scales-top p{font-size:14px;color:var(--muted);max-width:620px;margin-top:6px}
+  .scales-filters{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+  .scale-fbtn{font-size:12px;font-weight:700;padding:7px 13px;border-radius:99px;background:var(--paper);color:var(--muted);border:1px solid var(--line);transition:.18s}
+  .scale-fbtn:hover{border-color:var(--lilac);color:var(--lilac-dark)}
+  .scale-fbtn.active{background:var(--lilac);color:#fff;border-color:var(--lilac)}
+  .scales-grid-20{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .scale-mini{background:#FAF8FE;border:1px solid #E6DDF5;border-radius:14px;padding:12px 13px;display:flex;flex-direction:column;gap:5px;transition:.18s}
+  .scale-mini:hover{border-color:var(--lilac);background:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(109,76,187,.09)}
+  .scale-mini.hidden-scale{display:none}
+  .scale-mini-head{display:flex;align-items:center;justify-content:space-between;gap:6px}
+  .scale-code{font-size:11px;font-weight:800;background:var(--lilac);color:#fff;padding:2px 8px;border-radius:6px;letter-spacing:.2px}
+  .scale-area-tag{font-size:10px;font-weight:700;color:var(--lilac-dark);background:#EDE6FA;padding:2px 7px;border-radius:99px;white-space:nowrap}
+  .scale-mini h4{font-size:12.5px;font-weight:800;color:var(--ink);line-height:1.25;margin-top:2px}
+  .scale-mini p{font-size:11.5px;color:var(--muted);line-height:1.4}
+  .scales-roi-bar{margin-top:20px;background:linear-gradient(135deg,#2A2142,#4C3384);color:#fff;border-radius:18px;padding:18px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+  .scales-roi-stats{display:flex;flex-wrap:wrap;gap:22px}
+  .scales-roi-item strong{display:block;font-family:var(--serif);font-size:22px;color:#E9DDFC;line-height:1.1}
+  .scales-roi-item span{font-size:12px;color:rgba(255,255,255,.82)}
+
+  /* Demo Pre-consulta + Firma Digital + Sello Húmedo */
+  .sig-pad-box{background:#fff;border:1.5px dashed #CBBCE8;border-radius:12px;padding:12px;text-align:center;position:relative}
+  .sig-svg-path{stroke:#2A2142;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:340;stroke-dashoffset:340;animation:drawSig 2.2s ease forwards infinite}
+  @keyframes drawSig{0%{stroke-dashoffset:340}55%,100%{stroke-dashoffset:0}}
+  .pdf-sig-card{border:1px solid #CFC0EC;border-radius:11px;overflow:hidden;background:#FAF8FE}
+  .pdf-sig-head{background:#E8DCF8;color:#4B2E83;font-size:9.5px;font-weight:800;padding:5px 10px;letter-spacing:.4px}
+  .pdf-sig-body{display:grid;grid-template-columns:1.05fr 1fr auto;gap:9px;align-items:center;padding:10px}
+  .pdf-sig-white{background:#fff;border:1px solid #DFD3F8;border-radius:7px;height:52px;display:grid;place-items:center;padding:4px}
+  .pdf-sig-meta{font-size:9.5px;line-height:1.35;color:var(--ink)}
+  .pdf-sig-meta b{display:block;font-size:8.5px;color:#6D5499;letter-spacing:.3px;margin-top:3px}
+  .pdf-sig-meta b:first-child{margin-top:0}
+  .wet-stamp{width:54px;height:54px;border-radius:50%;border:2px double #5D3EA8;display:grid;place-items:center;text-align:center;color:#5D3EA8;font-size:7px;font-weight:800;line-height:1.1;transform:rotate(-8deg);opacity:.88;background:radial-gradient(circle,rgba(109,76,187,.05),rgba(109,76,187,.12))}
+
   footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:var(--muted);font-size:13.5px}
   .mobile-cta{display:none}
 
@@ -277,6 +339,7 @@
     .hero-ctas{justify-content:center}
     .vs-grid,.demo-row,.demo-row.rev,.plans-grid{grid-template-columns:1fr}
     .demo-row.rev .demo-copy,.demo-row.rev .demo-stage{order:initial}
+    .scales-grid-20{grid-template-columns:repeat(2,1fr)}
     .feat-grid{grid-template-columns:repeat(2,1fr)}
     .urgency-actions{align-items:flex-start}
   }
@@ -285,7 +348,12 @@
     .wrap{padding:0 16px}
     .stats{grid-template-columns:repeat(2,1fr)}
     .feat-grid{grid-template-columns:1fr}
+    .scales-grid-20{grid-template-columns:1fr}
+    .scales-showcase{padding:22px 16px}
     .demo-row{padding:22px 18px}
+    .demo-tabs{grid-template-columns:repeat(2,1fr)}
+    .pdf-sig-body{grid-template-columns:1fr;text-align:center}
+    .wet-stamp{margin:0 auto}
     .mse-grid{grid-template-columns:1fr}
     .btn-lg{width:100%}
     .nav-actions .btn-outline{display:none}
@@ -303,8 +371,9 @@
       <div><strong>Vine a Terapia</strong><span>Consultorio Online</span></div>
     </a>
     <nav class="nav-menu">
+      <a href="#escalas-pro">20 Escalas ✨</a>
+      <a href="#demo-preconsulta">Pre-consulta</a>
       <a href="#demos">Verlo por dentro</a>
-      <a href="#incluye">Qué incluye</a>
       <a href="#planes">Planes y oferta</a>
       <a href="/recursos">Biblioteca</a>
     </nav>
@@ -328,9 +397,9 @@
   <section class="hero">
     <div class="hero-grid">
       <div class="hero-copy">
-        <div class="hero-badge">⚡ Hecho por psicólogos · Para psicólogos</div>
+        <div class="hero-badge">✨ Gran Actualización · 20 Escalas Clínicas + Pre-consulta con Firma Digital</div>
         <h1>Tu consultorio online <em>en piloto asistido</em>.</h1>
-        <p class="lead">Registra tu verbatim y recibe <strong>sugerencias automáticas</strong>, motor <strong>DSM-5</strong>, informes en PDF y <strong>+1.000 fichas</strong> integradas en cada sesión.</p>
+        <p class="lead">Envía <strong>20 escalas clínicas validadas</strong> con corrección automática, recibe pacientes con <strong>pre-consulta y firma digital en PDF</strong>, registra verbatim con motor <strong>DSM-5</strong> y usa <strong>+1.000 fichas</strong> en cada sesión.</p>
         <div class="hero-ctas">
           <a class="btn btn-lg" href="https://pay.hotmart.com/H108944747X" target="_blank" rel="noopener">Activar Pro · <span class="strike">$159.99</span> $59.99/año →</a>
           <a class="btn btn-outline btn-lg" href="https://app.vineaterapia.com" target="_blank" rel="noopener">Prueba 14 días gratis</a>
@@ -406,29 +475,298 @@
         <span class="vs-tag">Vine a Terapia · Consultorio Pro</span>
         <h3>Todo tu flujo clínico unido en un solo espacio</h3>
         <ul class="vs-list">
-          <li><span>✓</span><span>Expedientes ilimitados con sesiones, verbatim, tareas, documentos y honorarios en un solo lugar.</span></li>
-          <li><span>✓</span><span><strong>Motor orientativo DSM-5</strong> que escanea tu proceso clínico y resalta indicadores clave.</span></li>
-          <li><span>✓</span><span><strong>Historia Clínica de 4 páginas e Informes Psicológicos</strong> generados automáticamente en PDF.</span></li>
-          <li><span>✓</span><span><strong>Notificaciones push discretas</strong> en tu celular (sin nombres de pacientes) + alertas de cobros pendientes.</span></li>
-          <li><span>✓</span><span><strong>+1.000 fichas y cuadernillos</strong> listos para adjuntar a cada sesión y enviar por WhatsApp.</span></li>
+          <li><span>✓</span><span><strong>20 Escalas Clínicas Validadas</strong> con enlace único por WhatsApp, corrección automática, interpretación ampliada y gráfico de evolución.</span></li>
+          <li><span>✓</span><span><strong>Pre-consulta digital con firma manuscrita</strong> que crea el expediente y exporta contrato y consentimiento en PDF.</span></li>
+          <li><span>✓</span><span><strong>Motor orientativo DSM-5</strong> que escanea tu verbatim y resalta indicadores clave de 23 categorías clínicas.</span></li>
+          <li><span>✓</span><span><strong>Historia Clínica de 4 páginas e Informes Psicológicos</strong> en PDF con tu firma digital y sello húmedo profesional.</span></li>
+          <li><span>✓</span><span><strong>Notificaciones push discretas</strong> + <strong>+1.000 fichas y cuadernillos</strong> listos para enviar por WhatsApp.</span></li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- 4 DEMOS EN VIVO 1:1 -->
+  <!-- 6 DEMOS EN VIVO 1:1 -->
   <section id="demos">
     <div class="sec-head">
-      <span class="kicker">Funcionamiento real por dentro</span>
-      <h2>Mira las otras 4 funciones que convierten tu consulta en otro nivel</h2>
-      <p>Estas vistas reproducen en vivo cómo trabaja Vine a Terapia con tus pacientes reales (datos ficticios de demostración).</p>
+      <span class="kicker">Funcionamiento real por dentro · Gran Actualización</span>
+      <h2>Mira en vivo las 6 herramientas que ahorran horas en tu consultorio</h2>
+      <p>Estas vistas reproducen en vivo cómo trabaja Vine a Terapia con tus pacientes reales (puedes hacer clic en cada paso o ver la secuencia automática).</p>
     </div>
 
     <div class="demo-stack">
-      <!-- DEMO 1: MOTOR DSM-5 -->
+      <!-- DEMO 01: GRAN ACTUALIZACIÓN — 20 ESCALAS CLÍNICAS VALIDADAS -->
+      <div class="demo-row featured-update" id="escalas-pro">
+        <div class="demo-copy">
+          <span class="demo-num new-badge">✨ 01 · Gran Actualización · 20 Escalas Validadas</span>
+          <h3>Envía 20 escalas clínicas por WhatsApp y recíbelas corregidas al instante</h3>
+          <p>Olvídate de buscar PDFs, imprimir hojas, sumar ítems invertidos a mano o explicar baremos en Excel. Envía un enlace privado de un solo uso y recibe la lectura clínica lista antes de la sesión.</p>
+          <div class="time-save-box">
+            <div class="time-save-ico">⏱️</div>
+            <div>
+              <strong>Ahorras entre 25 y 35 minutos por cada evaluación</strong>
+              <span>En 3 evaluaciones semanales recuperas +1.5 horas clínicas libres sin corrección manual.</span>
+            </div>
+          </div>
+          <ul class="demo-bullets">
+            <li><b>✓</b><span><strong>Enlace privado de un solo uso (7 días)</strong> listo para compartir por WhatsApp en un clic.</span></li>
+            <li><b>✓</b><span>El paciente solo responde desde su celular — <strong>nunca ve su puntaje ni baremos</strong>.</span></li>
+            <li><b>✓</b><span><strong>Corrección automática 100% exacta</strong> (ítems invertidos, subescalas y alertas de riesgo como el ítem 9 del PHQ-9).</span></li>
+            <li><b>✓</b><span><strong>Interpretación clínica ampliada</strong> con ítems de mayor peso, ejes para sesión y <strong>gráfico de evolución</strong> automático.</span></li>
+          </ul>
+          <a class="btn btn-sm" href="#planes">Quiero las 20 escalas en mi consultorio →</a>
+        </div>
+        <div class="demo-stage">
+          <div class="app-win">
+            <div class="app-bar">
+              <div class="app-dots"><i></i><i></i><i></i></div>
+              <span class="app-url">Escalas Clínicas · 20 instrumentos</span>
+              <span class="app-live" id="demo-sc-live">Paso 1 de 4</span>
+            </div>
+            <div class="demo-tabs" id="demo-sc-tabs">
+              <button type="button" class="demo-tab active" data-step="0">1. Enlace único</button>
+              <button type="button" class="demo-tab" data-step="1">2. Paciente</button>
+              <button type="button" class="demo-tab" data-step="2">3. Resultado</button>
+              <button type="button" class="demo-tab" data-step="3">4. Evolución</button>
+            </div>
+            <div class="app-body">
+              <!-- Paso 1: Enlace único + WhatsApp -->
+              <div class="demo-pane active" data-sc-pane="0">
+                <div style="background:#ECFDF5;border:1px solid #A7F3D0;border-radius:12px;padding:12px;margin-bottom:10px">
+                  <p style="font-size:11.5px;font-weight:800;color:#065F46;margin-bottom:6px">✅ Enlace de ULS-8 (Soledad Percibida) listo para enviar:</p>
+                  <div style="background:#fff;border:1px solid #A7F3D0;border-radius:8px;padding:7px 9px;font-family:ui-monospace,monospace;font-size:10.5px;color:#2A2142;margin-bottom:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">🔒 Enlace privado único · escala-uls8-9f4k2x8a</div>
+                  <div style="display:flex;flex-wrap:wrap;gap:6px">
+                    <span class="copy-pill">📋 Copiar enlace</span>
+                    <span class="wa-pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.9 9.87Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>Enviar por WhatsApp</span>
+                  </div>
+                </div>
+                <div class="sc-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;color:var(--ink);margin-bottom:6px"><span>Seguimiento de enlaces</span><span style="color:var(--muted);font-weight:600">Un solo uso · 7 días</span></div>
+                  <div style="display:flex;justify-content:space-between;align-items:center;padding:7px 9px;border-radius:9px;background:#FAF8FE;border:1px solid #EDE6FA;font-size:11px">
+                    <span><strong>ULS-8</strong> · Soledad Percibida</span>
+                    <span style="background:#FEF3C7;color:#92400E;font-weight:700;padding:2px 8px;border-radius:99px;font-size:10px">🟡 Pendiente</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Paso 2: Vista privada del paciente -->
+              <div class="demo-pane" data-sc-pane="1">
+                <div class="sc-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+                    <strong style="font-size:12px;color:var(--ink)">📱 Vista del paciente (sin puntajes)</strong>
+                    <span style="font-size:10px;font-weight:700;color:var(--lilac);background:var(--lilac-soft);padding:2px 8px;border-radius:99px">8 de 8 ítems</span>
+                  </div>
+                  <div class="sc-q"><span>1. Siento que me falta compañía</span><span class="sc-ans">Siempre</span></div>
+                  <div class="sc-q"><span>4. Me siento aislado/a de los demás</span><span class="sc-ans">Siempre</span></div>
+                  <div class="sc-q"><span>6. Puedo encontrar compañía cuando la deseo</span><span class="sc-ans">Nunca</span></div>
+                  <div style="margin-top:9px;display:flex;align-items:center;justify-content:space-between;font-size:10.5px;color:var(--emerald);font-weight:700;background:var(--emerald-soft);padding:7px 10px;border-radius:9px">
+                    <span>🔒 Respuestas enviadas en privado a tu psicólogo/a</span>
+                    <span>✓ Listo</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Paso 3: Interpretación clínica ampliada -->
+              <div class="demo-pane" data-sc-pane="2">
+                <div class="sc-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px">
+                    <div><span class="scale-code">ULS-8</span> <strong style="font-size:12px;color:var(--ink);margin-left:4px">Soledad Percibida (UCLA)</strong></div>
+                    <div style="display:flex;align-items:center;gap:6px"><strong style="font-size:12.5px;color:var(--ink)">28 / 32</strong><span style="background:#FEE2E2;color:#991B1B;border:1px solid #FECACA;font-size:10px;font-weight:800;padding:2px 8px;border-radius:99px">Soledad alta</span></div>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--muted)"><span>Posición en la escala (83% del rango)</span><span>Corte ≥ 22</span></div>
+                  <div class="sc-bar-track"><div class="sc-bar-fill" style="width:83%"></div></div>
+                  <p style="font-size:11px;color:var(--ink);line-height:1.45;margin-bottom:6px"><strong>Lectura clínica ampliada:</strong> Elevada discrepancia entre los vínculos deseados y los percibidos. Explorar aislamiento objetivo vs. soledad emocional y barreras vinculares.</p>
+                  <div class="sc-driver"><span><b>#1</b> Siento que me falta compañía</span><span><b>Siempre</b></span></div>
+                  <div class="sc-driver"><span><b>#6</b> Puedo encontrar compañía (ítem inv.)</span><span><b>Nunca</b></span></div>
+                </div>
+              </div>
+              <!-- Paso 4: Gráfico de evolución -->
+              <div class="demo-pane" data-sc-pane="3">
+                <div class="sc-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+                    <strong style="font-size:12px;color:var(--ink)">📈 Evolución clínica automática (ULS-8)</strong>
+                    <span style="font-size:10.5px;font-weight:800;color:#065F46;background:#ECFDF5;padding:2px 8px;border-radius:99px">↓ -15 pts en 4 sesiones</span>
+                  </div>
+                  <svg viewBox="0 0 320 122" style="width:100%;height:auto;display:block;background:#FAF8FE;border-radius:10px;border:1px solid #EDE6FA">
+                    <line x1="34" y1="22" x2="300" y2="22" stroke="#E6DDF5" stroke-dasharray="3 3"/>
+                    <line x1="34" y1="56" x2="300" y2="56" stroke="#E6DDF5" stroke-dasharray="3 3"/>
+                    <line x1="34" y1="90" x2="300" y2="90" stroke="#E6DDF5" stroke-dasharray="3 3"/>
+                    <path d="M52 24 L132 46 L212 68 L286 86 L286 102 L52 102 Z" fill="rgba(109,76,187,0.12)"/>
+                    <polyline points="52,24 132,46 212,68 286,86" fill="none" stroke="#6D4CBB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="52" cy="24" r="5" fill="#EF4444" stroke="#fff" stroke-width="2"/>
+                    <circle cx="132" cy="46" r="5" fill="#F59E0B" stroke="#fff" stroke-width="2"/>
+                    <circle cx="212" cy="68" r="5" fill="#6D4CBB" stroke="#fff" stroke-width="2"/>
+                    <circle cx="286" cy="86" r="5" fill="#059669" stroke="#fff" stroke-width="2"/>
+                    <text x="52" y="15" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991B1B">28</text>
+                    <text x="132" y="37" text-anchor="middle" font-size="9.5" font-weight="700" fill="#92400E">23</text>
+                    <text x="212" y="59" text-anchor="middle" font-size="9.5" font-weight="700" fill="#56389E">18</text>
+                    <text x="286" y="77" text-anchor="middle" font-size="9.5" font-weight="700" fill="#065F46">13</text>
+                    <text x="52" y="114" text-anchor="middle" font-size="9" fill="#6D6187">Sesión 1</text>
+                    <text x="132" y="114" text-anchor="middle" font-size="9" fill="#6D6187">Sesión 4</text>
+                    <text x="212" y="114" text-anchor="middle" font-size="9" fill="#6D6187">Sesión 8</text>
+                    <text x="286" y="114" text-anchor="middle" font-size="9" fill="#6D6187">Sesión 12</text>
+                  </svg>
+                  <p style="font-size:10.5px;color:var(--muted);margin-top:7px">Cada nueva aplicación se grafica automáticamente para respaldar avances terapéuticos e informes de alta.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VITRINA INTERACTIVA: LAS 20 ESCALAS CLÍNICAS VALIDADAS -->
+      <div class="scales-showcase">
+        <div class="scales-top">
+          <div>
+            <span class="demo-num new-badge" style="margin-bottom:8px">🧪 Catálogo completo incluido en tu consultorio</span>
+            <h3>Las 20 escalas clínicas validadas listas para aplicar en un clic</h3>
+            <p>Todas cuentan con baremos validados, cálculo automático de ítems invertidos, subescalas, interpretación clínica ampliada y seguimiento evolutivo en el expediente.</p>
+          </div>
+        </div>
+        <div class="scales-filters" id="scales-showcase-filters">
+          <button type="button" class="scale-fbtn active" data-area="all">Todas (20)</button>
+          <button type="button" class="scale-fbtn" data-area="animo">Ánimo y Ansiedad (5)</button>
+          <button type="button" class="scale-fbtn" data-area="trauma">Trauma y Estrés (4)</button>
+          <button type="button" class="scale-fbtn" data-area="neuro">Neurodesarrollo y Sueño (2)</button>
+          <button type="button" class="scale-fbtn" data-area="vinculos">Vínculos y Soledad (3)</button>
+          <button type="button" class="scale-fbtn" data-area="regulacion">Regulación y Autoestima (3)</button>
+          <button type="button" class="scale-fbtn" data-area="cuerpo">Cuerpo y Bienestar (3)</button>
+        </div>
+        <div class="scales-grid-20" id="scales-showcase-grid">
+          <div class="scale-mini" data-area="animo"><div class="scale-mini-head"><span class="scale-code">PHQ-9</span><span class="scale-area-tag">Depresión</span></div><h4>Cuestionario de Salud del Paciente</h4><p>Severidad depresiva y alerta automática en el ítem 9 de seguridad.</p></div>
+          <div class="scale-mini" data-area="animo"><div class="scale-mini-head"><span class="scale-code">GAD-7</span><span class="scale-area-tag">Ansiedad</span></div><h4>Escala de Ansiedad Generalizada</h4><p>Cuantifica preocupación excesiva y tensión ansiosa de las últimas 2 semanas.</p></div>
+          <div class="scale-mini" data-area="animo"><div class="scale-mini-head"><span class="scale-code">DASS-21</span><span class="scale-area-tag">3 subescalas</span></div><h4>Depresión, Ansiedad y Estrés</h4><p>Desglose simultáneo de los 3 ejes emocionales con baremos independientes.</p></div>
+          <div class="scale-mini" data-area="animo"><div class="scale-mini-head"><span class="scale-code">SPIN</span><span class="scale-area-tag">Ansiedad social</span></div><h4>Inventario de Fobia Social</h4><p>Evalúa temor, evitación y síntomas físicos frente al escrutinio social.</p></div>
+          <div class="scale-mini" data-area="animo"><div class="scale-mini-head"><span class="scale-code">OCI-R</span><span class="scale-area-tag">TOC · 6 ejes</span></div><h4>Inventario Obsesivo-Compulsivo</h4><p>Mide lavado, comprobación, orden, acumulación, obsesiones y neutralización.</p></div>
+          <div class="scale-mini" data-area="trauma"><div class="scale-mini-head"><span class="scale-code">PCL-5</span><span class="scale-area-tag">TEPT DSM-5</span></div><h4>Lista de Síntomas de Estrés Postraumático</h4><p>Puntaje total y 4 clústeres DSM-5 (intrusión, evitación, cognición, alerta).</p></div>
+          <div class="scale-mini" data-area="trauma"><div class="scale-mini-head"><span class="scale-code">PSS-10</span><span class="scale-area-tag">Estrés</span></div><h4>Escala de Estrés Percibido</h4><p>Evalúa sobrecarga cotidiana y percepción de control (con ítems invertidos).</p></div>
+          <div class="scale-mini" data-area="trauma"><div class="scale-mini-head"><span class="scale-code">CBI</span><span class="scale-area-tag">Burnout</span></div><h4>Inventario de Burnout de Copenhague</h4><p>Desgaste personal, laboral y en el trato con personas/clientes.</p></div>
+          <div class="scale-mini" data-area="trauma"><div class="scale-mini-head"><span class="scale-code">ICG</span><span class="scale-area-tag">Duelo</span></div><h4>Inventario de Duelo Complicado</h4><p>Detecta anhelo persistente, evitación y dificultad de integración tras pérdidas.</p></div>
+          <div class="scale-mini" data-area="neuro"><div class="scale-mini-head"><span class="scale-code">ASRS v1.1</span><span class="scale-area-tag">TDAH Adulto</span></div><h4>Tamizaje de TDAH en Adultos (OMS)</h4><p>Cribado breve validado por la OMS para inatención e hiperactividad adulta.</p></div>
+          <div class="scale-mini" data-area="neuro"><div class="scale-mini-head"><span class="scale-code">AIS-8</span><span class="scale-area-tag">Sueño</span></div><h4>Escala de Insomnio de Atenas</h4><p>Evalúa conciliación, despertares, calidad del sueño y repercusión diurna.</p></div>
+          <div class="scale-mini" data-area="vinculos"><div class="scale-mini-head"><span class="scale-code">ECR-12</span><span class="scale-area-tag">Apego</span></div><h4>Experiencias en Relaciones Cercanas</h4><p>Mide ansiedad ante el abandono y evitación de la intimidad en adultos.</p></div>
+          <div class="scale-mini" data-area="vinculos"><div class="scale-mini-head"><span class="scale-code">CSI-16</span><span class="scale-area-tag">Pareja</span></div><h4>Índice de Satisfacción de Pareja</h4><p>Cuantifica bienestar relacional con punto de corte clínico validado.</p></div>
+          <div class="scale-mini" data-area="vinculos"><div class="scale-mini-head"><span class="scale-code">ULS-8</span><span class="scale-area-tag">Soledad</span></div><h4>Escala de Soledad Percibida (UCLA)</h4><p>Mide desconexión subjetiva y brecha entre red deseada y percibida.</p></div>
+          <div class="scale-mini" data-area="regulacion"><div class="scale-mini-head"><span class="scale-code">DERS-18</span><span class="scale-area-tag">6 facetas</span></div><h4>Dificultades de Regulación Emocional</h4><p>Analiza conciencia, claridad, impulsividad, metas, aceptación y estrategias.</p></div>
+          <div class="scale-mini" data-area="regulacion"><div class="scale-mini-head"><span class="scale-code">RSES</span><span class="scale-area-tag">Autoestima</span></div><h4>Escala de Autoestima de Rosenberg</h4><p>Valora aceptación y autovaloración global con corrección automática.</p></div>
+          <div class="scale-mini" data-area="regulacion"><div class="scale-mini-head"><span class="scale-code">BRS</span><span class="scale-area-tag">Resiliencia</span></div><h4>Escala Breve de Resiliencia</h4><p>Evalúa capacidad percibida para recuperarse tras crisis y adversidades.</p></div>
+          <div class="scale-mini" data-area="cuerpo"><div class="scale-mini-head"><span class="scale-code">WHO-5</span><span class="scale-area-tag">Bienestar OMS</span></div><h4>Índice de Bienestar Psicológico</h4><p>Mide vitalidad, calma y estado de ánimo positivo (escala 0–100%).</p></div>
+          <div class="scale-mini" data-area="cuerpo"><div class="scale-mini-head"><span class="scale-code">PHQ-15</span><span class="scale-area-tag">Somático</span></div><h4>Escala de Síntomas Somáticos</h4><p>Cuantifica la carga de 15 molestias físicas frecuentes vinculadas al malestar.</p></div>
+          <div class="scale-mini" data-area="cuerpo"><div class="scale-mini-head"><span class="scale-code">EAT-26</span><span class="scale-area-tag">Alimentación</span></div><h4>Test de Actitudes Alimentarias</h4><p>Tamizaje clínico de conductas de riesgo alimentario e imagen corporal.</p></div>
+        </div>
+        <div class="scales-roi-bar">
+          <div class="scales-roi-stats">
+            <div class="scales-roi-item"><strong>20 escalas</strong><span>Validadas y listas hoy</span></div>
+            <div class="scales-roi-item"><strong>0 min</strong><span>De corrección manual</span></div>
+            <div class="scales-roi-item"><strong>+6 horas/mes</strong><span>Ahorradas en consulta</span></div>
+          </div>
+          <a class="btn btn-white btn-sm" href="#planes">Activar Consultorio Pro · $59.99/año →</a>
+        </div>
+      </div>
+
+      <!-- DEMO 02: INGRESO DE NUEVO PACIENTE (PRE-CONSULTA + FIRMA DIGITAL + PDF) -->
+      <div class="demo-row rev" id="demo-preconsulta">
+        <div class="demo-copy">
+          <span class="demo-num">02 · Primer contacto profesional sin papeleo</span>
+          <h3>Ingreso de paciente con pre-consulta, firma digital y exportación a PDF</h3>
+          <p>Envía un enlace privado antes de la primera entrevista. Tu paciente completa su ficha, lee y <strong>firma digitalmente</strong> tu contrato terapéutico y consentimiento informado, y todo queda archivado en su expediente listo para exportar en PDF.</p>
+          <div class="time-save-box">
+            <div class="time-save-ico">⚡</div>
+            <div>
+              <strong>Ahorra 15–20 minutos en cada primer ingreso</strong>
+              <span>Empiezas la sesión 1 directamente en lo clínico, con respaldo legal firmado y archivado.</span>
+            </div>
+          </div>
+          <ul class="demo-bullets">
+            <li><b>✓</b><span>Enlace único de <strong>Pre-consulta</strong> (válido 7 días) con envío directo por <strong>WhatsApp</strong>.</span></li>
+            <li><b>✓</b><span><strong>Firma manuscrita digital</strong> en pantalla (celular o PC) con registro de fecha, hora y constancia de aceptación.</span></li>
+            <li><b>✓</b><span>Se guarda automáticamente en la ficha del paciente y genera <strong>PDF profesional con tu firma digital y sello húmedo</strong>.</span></li>
+          </ul>
+          <a class="btn btn-sm" href="#planes">Automatizar mis ingresos hoy →</a>
+        </div>
+        <div class="demo-stage">
+          <div class="app-win">
+            <div class="app-bar">
+              <div class="app-dots"><i></i><i></i><i></i></div>
+              <span class="app-url">Pre-consulta · Nuevo ingreso</span>
+              <span class="app-live" id="demo-pre-live">Paso 1 de 4</span>
+            </div>
+            <div class="demo-tabs" id="demo-pre-tabs">
+              <button type="button" class="demo-tab active" data-step="0">1. Enlace</button>
+              <button type="button" class="demo-tab" data-step="1">2. Ficha</button>
+              <button type="button" class="demo-tab" data-step="2">3. Firma</button>
+              <button type="button" class="demo-tab" data-step="3">4. PDF</button>
+            </div>
+            <div class="app-body">
+              <!-- Paso 1: Generar enlace Pre-consulta -->
+              <div class="demo-pane active" data-pre-pane="0">
+                <div class="sc-card" style="margin-bottom:9px">
+                  <p style="font-size:12px;font-weight:800;color:var(--ink);margin-bottom:3px">✨ Nuevo ingreso (Pre-consulta)</p>
+                  <p style="font-size:11px;color:var(--muted);margin-bottom:8px">Enlace privado de un solo uso para llenar ficha, firmar documentos y pre-agendar.</p>
+                  <div style="background:#ECFDF5;border:1px solid #A7F3D0;border-radius:10px;padding:10px">
+                    <div style="font-family:ui-monospace,monospace;font-size:10.5px;color:#2A2142;background:#fff;border:1px solid #A7F3D0;border-radius:7px;padding:6px 8px;margin-bottom:7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">🔒 Enlace privado único · ingreso-camila-7x9p2m</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:6px">
+                      <span class="copy-pill">📋 Copiar enlace</span>
+                      <span class="wa-pill"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.9 9.87Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>Enviar por WhatsApp</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Paso 2: Paciente llena su ficha -->
+              <div class="demo-pane" data-pre-pane="1">
+                <div class="sc-card">
+                  <p style="font-size:11.5px;font-weight:800;color:var(--lilac-dark);margin-bottom:7px">📝 Ficha de ingreso completada por la paciente</p>
+                  <div class="hc-fields" style="margin-bottom:0">
+                    <div class="hc-field"><label>Nombre completo · Teléfono</label><div class="hc-val">Camila Rojas · +56 9 8412-XXXX</div></div>
+                    <div class="hc-field"><label>Motivo de consulta inicial</label><div class="hc-val">Ansiedad laboral, sobrecarga y dificultad para poner límites</div></div>
+                    <div class="hc-field"><label>Contacto de emergencia &amp; Pre-agenda</label><div class="hc-val">Laura Rojas (Hermana) · Primera sesión solicitada: Jue 18:00</div></div>
+                  </div>
+                </div>
+              </div>
+              <!-- Paso 3: Firma digital manuscrita -->
+              <div class="demo-pane" data-pre-pane="2">
+                <div class="sc-card">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+                    <strong style="font-size:11.5px;color:var(--ink)">✍️ Consentimiento Informado y Contrato</strong>
+                    <span style="font-size:10px;font-weight:700;color:#065F46;background:#ECFDF5;padding:2px 7px;border-radius:99px">✓ Leído y aceptado</span>
+                  </div>
+                  <div class="sig-pad-box">
+                    <svg viewBox="0 0 240 62" style="width:200px;height:52px;display:block;margin:0 auto">
+                      <path class="sig-svg-path" d="M24,44 C32,16 46,14 42,40 C39,52 54,48 64,34 C72,24 78,44 88,38 C98,32 104,20 108,38 C112,48 124,30 136,36 C148,42 162,28 178,34 C190,38 202,36 214,34"/>
+                    </svg>
+                    <span style="font-size:10px;color:var(--muted)">Firma manuscrita digital · Camila Rojas · 27 dic 2026</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Paso 4: Guardado en expediente + PDF con firma y sello -->
+              <div class="demo-pane" data-pre-pane="3">
+                <div class="pdf-sig-card" style="margin-bottom:8px">
+                  <div class="pdf-sig-head">FIRMA DIGITAL Y CONSTANCIA DEL PROFESIONAL</div>
+                  <div class="pdf-sig-body">
+                    <div class="pdf-sig-white">
+                      <svg viewBox="0 0 180 48" style="width:100%;height:38px">
+                        <path d="M16,32 C26,10 38,14 34,30 C32,40 48,32 58,24 C68,16 74,34 86,28 C98,22 114,28 142,26" stroke="#2A2142" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                      </svg>
+                    </div>
+                    <div class="pdf-sig-meta">
+                      <b>PROFESIONAL:</b>Psic. Andrea Silva · Reg. 12.345
+                      <b>ESTADO:</b>Firmado digitalmente
+                      <b>FECHA Y HORA:</b>27 dic 2026, 07:08 p. m.
+                    </div>
+                    <div class="wet-stamp">VINE A<br/>TERAPIA<br/>★</div>
+                  </div>
+                </div>
+                <div class="mse-pdf show" style="margin-top:0;opacity:1;transform:none">
+                  <div><strong>📄 Contrato-y-Consentimiento-Camila-R.pdf</strong><span>Guardado en el expediente · Listo para descargar</span></div>
+                  <span style="font-size:11px;font-weight:800;color:#065F46">✓ PDF</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEMO 03: MOTOR DSM-5 -->
       <div class="demo-row">
         <div class="demo-copy">
-          <span class="demo-num">01 · Exclusivo de Vine a Terapia</span>
+          <span class="demo-num">03 · Exclusivo de Vine a Terapia</span>
           <h3>Motor orientativo de síntomas y conductas (DSM-5)</h3>
           <p>Mientras registras el motivo de consulta y el verbatim de cada sesión, el motor analiza automáticamente <strong>23 categorías clínicas</strong> y destaca indicadores recurrentes para que no se te escape ningún patrón entre sesiones.</p>
           <ul class="demo-bullets">
@@ -471,11 +809,11 @@
         </div>
       </div>
 
-      <!-- DEMO 2: INFORMES PSICOLÓGICOS AUTOMATIZADOS -->
+      <!-- DEMO 04: INFORMES PSICOLÓGICOS AUTOMATIZADOS -->
       <div class="demo-row rev">
         <div class="demo-copy">
-          <span class="demo-num">02 · Ahorra horas de redacción</span>
-          <h3>Informes psicológicos automatizados en PDF profesional</h3>
+          <span class="demo-num">04 · Ahorra horas de redacción</span>
+          <h3>Informes psicológicos automatizados en PDF con firma y sello</h3>
           <p>Olvídate de pasar domingos formateando documentos en Word. Marca los dominios clínicos evaluados y genera en un clic tu <strong>Examen del Estado Mental (MSE)</strong> o <strong>Informe Psicológico de Mascota de Apoyo Emocional</strong> con tu firma y datos profesionales.</p>
           <ul class="demo-bullets">
             <li><b>✓</b><span>Redacción clínica estructurada automáticamente según los criterios seleccionados.</span></li>
@@ -517,10 +855,10 @@
         </div>
       </div>
 
-      <!-- DEMO 3: HISTORIA CLÍNICA AUTOMATIZADA -->
+      <!-- DEMO 05: HISTORIA CLÍNICA AUTOMATIZADA -->
       <div class="demo-row">
         <div class="demo-copy">
-          <span class="demo-num">03 · Expediente impecable desde la sesión 1</span>
+          <span class="demo-num">05 · Expediente impecable desde la sesión 1</span>
           <h3>Historia clínica oficial de 4 páginas auto-rellenable</h3>
           <p>Registra una sola vez los datos personales, motivo de consulta, antecedentes y objetivos de tu paciente. Cuando necesites el expediente formal, el sistema compila automáticamente el <strong>PDF oficial de 4 páginas</strong> y el <strong>Informe de Alta Terapéutico</strong>.</p>
           <ul class="demo-bullets">
@@ -570,10 +908,10 @@
         </div>
       </div>
 
-      <!-- DEMO 4: RECORDATORIOS INTELIGENTES -->
+      <!-- DEMO 06: RECORDATORIOS INTELIGENTES -->
       <div class="demo-row rev">
         <div class="demo-copy">
-          <span class="demo-num">04 · Cero olvidos y cero cobros perdidos</span>
+          <span class="demo-num">06 · Cero olvidos y cero cobros perdidos</span>
           <h3>Recordatorios push discretos, cobros y Google Calendar</h3>
           <p>Recibe avisos directamente en la pantalla de tu celular —incluso con la app cerrada— con la anticipación que tú elijas (10 min, 15 min, 30 min, 1 h, 2 h o 1 día antes) y <strong>sin exponer jamás nombres de pacientes</strong>.</p>
           <ul class="demo-bullets">
@@ -739,11 +1077,11 @@
           </div>
           <ul class="plan-list">
             <li><span class="chk">✓</span><span><strong>Todo lo incluido en Consultorio Esencial</strong> (pacientes ilimitados)</span></li>
-            <li><span class="chk">✓</span><span><strong>Motor orientativo DSM-5</strong> en el análisis de expedientes y sesiones</span></li>
-            <li><span class="chk">✓</span><span><strong>Informes Psicológicos automatizados</strong> (MSE y Apoyo Emocional) en PDF</span></li>
+            <li><span class="chk">✓</span><span><strong>20 Escalas Clínicas Validadas</strong> con enlace único por WhatsApp, corrección automática, interpretación ampliada y gráfico de evolución</span></li>
+            <li><span class="chk">✓</span><span><strong>Pre-consulta digital con firma manuscrita</strong> que crea el expediente y exporta contrato y consentimiento en PDF</span></li>
+            <li><span class="chk">✓</span><span><strong>Motor orientativo DSM-5</strong> + <strong>Informes Psicológicos en PDF</strong> con tu firma digital y sello húmedo</span></li>
             <li><span class="chk">✓</span><span><strong>Notificaciones push discretas</strong> en celular + alertas de cobros pendientes</span></li>
-            <li><span class="chk">✓</span><span><strong>Acceso completo a la Biblioteca Psicológica (+1.000 recursos)</strong> y cuadernillos</span></li>
-            <li><span class="chk">✓</span><span>Selector de recursos integrado dentro de cada sesión + actualizaciones mensuales</span></li>
+            <li><span class="chk">✓</span><span><strong>Acceso completo a la Biblioteca Psicológica (+1.000 recursos)</strong> y cuadernillos + actualizaciones mensuales</span></li>
           </ul>
         </div>
         <div class="plan-foot">
@@ -980,6 +1318,57 @@
     idx=(idx+1)%steps.length;
   }
   tick(); setInterval(tick, 2200);
+})();
+
+// 7) Demo 01: Escalas Clínicas (4 pasos interactivos + rotación automática)
+(function(){
+  const tabs=Array.from(document.querySelectorAll('#demo-sc-tabs .demo-tab'));
+  const panes=Array.from(document.querySelectorAll('[data-sc-pane]'));
+  const live=document.getElementById('demo-sc-live');
+  if(!tabs.length||!panes.length) return;
+  let cur=0, pausedUntil=0;
+  function show(i){
+    cur=i;
+    tabs.forEach((t,idx)=>t.classList.toggle('active',idx===i));
+    panes.forEach((p,idx)=>p.classList.toggle('active',idx===i));
+    if(live) live.textContent='Paso '+(i+1)+' de 4';
+  }
+  tabs.forEach((t,i)=>t.addEventListener('click',()=>{ pausedUntil=Date.now()+12000; show(i); }));
+  show(0);
+  setInterval(()=>{ if(Date.now()<pausedUntil) return; show((cur+1)%4); }, 3400);
+})();
+
+// 8) Filtro interactivo de la vitrina de las 20 escalas
+(function(){
+  const btns=Array.from(document.querySelectorAll('#scales-showcase-filters .scale-fbtn'));
+  const cards=Array.from(document.querySelectorAll('#scales-showcase-grid .scale-mini'));
+  if(!btns.length||!cards.length) return;
+  btns.forEach(btn=>btn.addEventListener('click',()=>{
+    const area=btn.getAttribute('data-area')||'all';
+    btns.forEach(b=>b.classList.toggle('active',b===btn));
+    cards.forEach(c=>{
+      const match=area==='all'||c.getAttribute('data-area')===area;
+      c.classList.toggle('hidden-scale',!match);
+    });
+  }));
+})();
+
+// 9) Demo 02: Pre-consulta + Firma Digital + PDF (4 pasos interactivos + rotación automática)
+(function(){
+  const tabs=Array.from(document.querySelectorAll('#demo-pre-tabs .demo-tab'));
+  const panes=Array.from(document.querySelectorAll('[data-pre-pane]'));
+  const live=document.getElementById('demo-pre-live');
+  if(!tabs.length||!panes.length) return;
+  let cur=0, pausedUntil=0;
+  function show(i){
+    cur=i;
+    tabs.forEach((t,idx)=>t.classList.toggle('active',idx===i));
+    panes.forEach((p,idx)=>p.classList.toggle('active',idx===i));
+    if(live) live.textContent='Paso '+(i+1)+' de 4';
+  }
+  tabs.forEach((t,i)=>t.addEventListener('click',()=>{ pausedUntil=Date.now()+12000; show(i); }));
+  show(0);
+  setInterval(()=>{ if(Date.now()<pausedUntil) return; show((cur+1)%4); }, 3400);
 })();
 </script>
 </body>
