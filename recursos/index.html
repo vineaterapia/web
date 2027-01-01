@@ -327,7 +327,7 @@ fbq('track', 'ViewContent', {content_name: 'Biblioteca Clinica Vine a Terapia', 
 
 <footer>
   <div class="wrap">
-    <strong>Vine a Terapia</strong> · vineaterapia.com · Consultas: <a href="mailto:hola@vineaterapia.com" style="color:var(--lilac);font-weight:600">hola@vineaterapia.com</a>
+    <strong>Vine a Terapia</strong> · vineaterapia.com · Consultas: <a href="mailto:hola@vineaterapia.com" style="color:var(--lilac);font-weight:600">hola@vineaterapia.com</a> · <a href="/terminos/" onclick="if(window.openLegalModal){event.preventDefault();window.openLegalModal('terminos');}">Términos y Condiciones</a> · <a href="/privacidad/" onclick="if(window.openLegalModal){event.preventDefault();window.openLegalModal('privacidad');}">Política de Privacidad</a>
   </div>
 </footer>
 
@@ -355,5 +355,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementB
   tick();setInterval(tick,1000);
 })();
 </script>
+<script src="/legal-modal.js?v=1"></script>
 </body>
 </html>

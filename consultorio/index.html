@@ -1197,7 +1197,7 @@ fbq('track', 'ViewContent', {content_name: 'Consultorio Online Pro + Biblioteca'
 
 <footer>
   <div class="wrap">
-    <strong>Vine a Terapia</strong> · <a href="/">Inicio</a> · <a href="/recursos">Biblioteca (+1.000 fichas)</a> · <a href="https://app.vineaterapia.com" target="_blank" rel="noopener">Ingresar a la App</a> · <a href="mailto:hola@vineaterapia.com" style="color:var(--lilac);font-weight:700">hola@vineaterapia.com</a>
+    <strong>Vine a Terapia</strong> · <a href="/">Inicio</a> · <a href="/recursos">Biblioteca (+1.000 fichas)</a> · <a href="https://app.vineaterapia.com" target="_blank" rel="noopener">Ingresar a la App</a> · <a href="mailto:hola@vineaterapia.com" style="color:var(--lilac);font-weight:700">hola@vineaterapia.com</a> · <a href="/terminos/" onclick="if(window.openLegalModal){event.preventDefault();window.openLegalModal('terminos');}">Términos y Condiciones</a> · <a href="/privacidad/" onclick="if(window.openLegalModal){event.preventDefault();window.openLegalModal('privacidad');}">Política de Privacidad</a>
   </div>
 </footer>
 
@@ -1389,5 +1389,6 @@ fbq('track', 'ViewContent', {content_name: 'Consultorio Online Pro + Biblioteca'
   setInterval(()=>{ if(Date.now()<pausedUntil) return; show((cur+1)%4); }, 3400);
 })();
 </script>
+<script src="/legal-modal.js?v=1"></script>
 </body>
 </html>
