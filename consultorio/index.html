@@ -1036,6 +1036,61 @@ fbq('track', 'ViewContent', {content_name: 'Consultorio Online Pro + Biblioteca'
     </div>
   </section>
 
+  <!-- CALCULADORA INTERACTIVA DE ROI -->
+  <section id="calculadora-roi" style="padding:56px 0">
+    <div class="wrap">
+      <div style="background:#FFFFFF;border:1px solid var(--line);border-radius:24px;padding:34px 30px;box-shadow:0 14px 38px rgba(42,33,66,.06)">
+        <div style="text-align:center;max-width:680px;margin:0 auto 28px">
+          <p style="font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--lilac);margin:0 0 8px">Calcula tu retorno</p>
+          <h2 style="font-family:var(--serif);font-size:clamp(24px,3.6vw,34px);line-height:1.2;margin:0 0 10px;color:var(--ink)">¿Cuánto te cuesta hoy el desorden administrativo?</h2>
+          <p style="margin:0;color:var(--muted);font-size:15px">Ajusta los números a tu consultorio y mira en segundos cómo se paga solo tu año completo.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;align-items:center">
+          <div style="display:flex;flex-direction:column;gap:18px">
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:6px">
+                <label for="roi-fee">Valor promedio de tu sesión (USD)</label>
+                <span id="roi-fee-val" style="color:var(--lilac)">$35 USD</span>
+              </div>
+              <input id="roi-fee" type="range" min="10" max="120" step="5" value="35" style="width:100%;accent-color:var(--lilac);cursor:pointer">
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:6px">
+                <label for="roi-missed">Sesiones perdidas o cobradas tarde / mes</label>
+                <span id="roi-missed-val" style="color:var(--lilac)">2 sesiones</span>
+              </div>
+              <input id="roi-missed" type="range" min="1" max="10" step="1" value="2" style="width:100%;accent-color:var(--lilac);cursor:pointer">
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:6px">
+                <label for="roi-hours">Horas semanales en informes, fichas y cobros</label>
+                <span id="roi-hours-val" style="color:var(--lilac)">4 h/semana</span>
+              </div>
+              <input id="roi-hours" type="range" min="1" max="12" step="1" value="4" style="width:100%;accent-color:var(--lilac);cursor:pointer">
+            </div>
+          </div>
+          <div style="background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+              <div style="background:#FFFFFF;border:1px solid var(--line);border-radius:14px;padding:14px">
+                <div style="font-size:11.5px;color:var(--muted);font-weight:600">En juego cada mes</div>
+                <div id="roi-money" style="font-family:var(--serif);font-size:26px;font-weight:700;color:var(--ink);margin-top:2px">$70 USD</div>
+              </div>
+              <div style="background:#FFFFFF;border:1px solid var(--line);border-radius:14px;padding:14px">
+                <div style="font-size:11.5px;color:var(--muted);font-weight:600">Tiempo recuperable / mes</div>
+                <div id="roi-time" style="font-family:var(--serif);font-size:26px;font-weight:700;color:var(--lilac);margin-top:2px">~10 h</div>
+              </div>
+            </div>
+            <div style="background:#FFFFFF;border:1px solid var(--lilac-mid);border-radius:14px;padding:14px 16px">
+              <div style="font-size:12px;color:var(--muted)">Tu plan anual de <strong>Vine a Terapia ($25.99 USD/año)</strong></div>
+              <div id="roi-payback" style="font-size:15px;font-weight:800;color:var(--lilac-dark);margin-top:3px">Se paga con solo 0.7 sesiones en todo el año.</div>
+            </div>
+            <a class="btn btn-sm" href="#planes" style="text-align:center;justify-content:center">Activar Consultorio Pro · $25.99/año →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- PLANES (ESPEJO EXACTO DE "MI PLAN") -->
   <section id="planes">
     <div class="sec-head">
@@ -1387,6 +1442,32 @@ fbq('track', 'ViewContent', {content_name: 'Consultorio Online Pro + Biblioteca'
   tabs.forEach((t,i)=>t.addEventListener('click',()=>{ pausedUntil=Date.now()+12000; show(i); }));
   show(0);
   setInterval(()=>{ if(Date.now()<pausedUntil) return; show((cur+1)%4); }, 3400);
+})();
+</script>
+<script>
+(function(){
+  var fee = document.getElementById('roi-fee');
+  var missed = document.getElementById('roi-missed');
+  var hours = document.getElementById('roi-hours');
+  if(!fee || !missed || !hours) return;
+  function updateRoi(){
+    var f = Number(fee.value || 35);
+    var m = Number(missed.value || 2);
+    var h = Number(hours.value || 4);
+    var monthlyMoney = f * m;
+    var savedHours = Math.round(h * 4 * 0.65);
+    var sessionsForYear = (25.99 / f);
+    document.getElementById('roi-fee-val').textContent = '$' + f + ' USD';
+    document.getElementById('roi-missed-val').textContent = m + (m === 1 ? ' sesión' : ' sesiones');
+    document.getElementById('roi-hours-val').textContent = h + ' h/semana';
+    document.getElementById('roi-money').textContent = '$' + monthlyMoney + ' USD';
+    document.getElementById('roi-time').textContent = '~' + savedHours + ' h';
+    document.getElementById('roi-payback').textContent = sessionsForYear <= 1
+      ? 'Se paga con menos de 1 sesión en todo el año (' + sessionsForYear.toFixed(1) + ' sesiones).'
+      : 'Se paga con solo ' + sessionsForYear.toFixed(1) + ' sesiones en todo el año.';
+  }
+  [fee, missed, hours].forEach(function(el){ el.addEventListener('input', updateRoi); });
+  updateRoi();
 })();
 </script>
 <script src="/legal-modal.js?v=1"></script>
